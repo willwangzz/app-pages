@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wrist Brawl — Support</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+    color: #1d1d1f;
+    background: #f5f5f7;
+  }
+  .container {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 48px;
+  }
+  header img {
+    width: 96px;
+    height: 96px;
+    border-radius: 22px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    margin-bottom: 16px;
+  }
+  header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  header p {
+    margin-top: 8px;
+    color: #6e6e73;
+    font-size: 0.95rem;
+  }
+  .lang-toggle {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 40px;
+  }
+  .lang-toggle button {
+    padding: 8px 20px;
+    border: 1.5px solid #d2d2d7;
+    border-radius: 20px;
+    background: #fff;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .lang-toggle button.active {
+    background: #1d1d1f;
+    color: #fff;
+    border-color: #1d1d1f;
+  }
+  .lang-toggle button:hover:not(.active) {
+    border-color: #1d1d1f;
+  }
+  section {
+    background: #fff;
+    border-radius: 16px;
+    padding: 32px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+  section h2 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+  section p, section ul {
+    color: #424245;
+    font-size: 0.95rem;
+  }
+  section ul {
+    padding-left: 20px;
+    margin-top: 8px;
+  }
+  section ul li {
+    margin-bottom: 6px;
+  }
+  .highlight {
+    background: #f0fdf4;
+    border-left: 4px solid #22c55e;
+    padding: 16px 20px;
+    border-radius: 0 12px 12px 0;
+    margin-top: 12px;
+  }
+  .highlight p {
+    color: #166534;
+    font-weight: 500;
+  }
+  footer {
+    text-align: center;
+    color: #86868b;
+    font-size: 0.85rem;
+    margin-top: 48px;
+  }
+  footer a {
+    color: #6e6e73;
+  }
+  a { color: #0066cc; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <img src="icon.png" alt="Wrist Brawl icon">
+    <h1 id="app-name">Wrist Brawl</h1>
+    <p id="subtitle-en">A ball-battle party game for Apple Watch</p>
+    <p id="subtitle-hans" class="hidden">Apple Watch 上的小球大乱斗派对游戏</p>
+    <p id="subtitle-hant" class="hidden">Apple Watch 上的小球大亂鬥派對遊戲</p>
+    <p id="subtitle-ja" class="hidden">Apple Watch で遊ぶボール大乱闘パーティーゲーム</p>
+  </header>
+
+  <div class="lang-toggle">
+    <button id="btn-en" class="active" onclick="switchLang('en')">English</button>
+    <button id="btn-hans" onclick="switchLang('hans')">简体中文</button>
+    <button id="btn-hant" onclick="switchLang('hant')">繁體中文</button>
+    <button id="btn-ja" onclick="switchLang('ja')">日本語</button>
+  </div>
+
+  <div id="lang-en" lang="en">
+    <section>
+      <h2>What it does</h2>
+      <p>A party game on your wrist. Pick a mode and 2–8 balls, then watch them fight it out on your Apple Watch — every match is different and lasts about 20 seconds. Put your friends' names on the balls and let the match decide who buys coffee.</p>
+    </section>
+    <section>
+      <h2>8 game modes</h2>
+      <ul>
+        <li><strong>Line Grab</strong> — touch someone's line to steal it; lose all your lines and you're out</li>
+        <li><strong>Line Cut</strong> — snap other balls' lines</li>
+        <li><strong>Territory</strong> — paint the arena in your colour; biggest area wins</li>
+        <li><strong>Territory+</strong> — territory with speed, size and bomb power-ups</li>
+        <li><strong>Attack</strong> — grab swords, guns, shields and health packs</li>
+        <li><strong>Weapon Balls</strong> — spinning weapons that get stronger with every hit</li>
+        <li><strong>Spider Web</strong> — sticky strands that slow and hurt enemies</li>
+        <li><strong>Ring Escape</strong> — break out of four spinning rings first</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Features</h2>
+      <ul>
+        <li><strong>Works on Apple Watch alone</strong> — no iPhone needed to play</li>
+        <li><strong>Names on the balls</strong> — type them, or pick from your contacts; see each player's name and live ranking during the match</li>
+        <li><strong>iPhone companion</strong> — play on the big screen; matches from your watch sync over automatically</li>
+        <li><strong>Match videos</strong> — turn any match into a 9:16 video with sound, ready for social media</li>
+        <li><strong>Watch-face complication</strong> — start a match from your watch face</li>
+      </ul>
+      <p style="margin-top: 12px;">Available for Apple Watch and iPhone. Play, history and the watch app are free. A one-time purchase (no subscription) unlocks sharing and saving match videos.</p>
+    </section>
+    <section>
+      <h2>Privacy</h2>
+      <div class="highlight">
+        <p>No data is collected by the developer. Names and match history stay on your devices.</p>
+      </div>
+      <p style="margin-top: 12px;">Read the full <a href="privacy-policy.html">Privacy Policy</a>.</p>
+    </section>
+    <section>
+      <h2>FAQ</h2>
+      <p><strong>The watch screen turns off during a match.</strong><br>Turn your wrist up and the match continues where it paused. To keep the screen on longer, go to Settings › Display &amp; Brightness › Wake Duration on your Apple Watch and choose 70 seconds.</p>
+      <p></p>
+      <p><strong>How do I make a video of a match I played on my watch?</strong><br>Install Wrist Brawl on your iPhone. Watch matches sync automatically — open the History tab, pick the match and tap Share or Save.</p>
+      <p></p>
+      <p><strong>I bought the full version on another device.</strong><br>Open the paywall and tap Restore Purchase.</p>
+    </section>
+    <section>
+      <h2>Support</h2>
+      <p>Questions or feedback? Email <a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a>.</p>
+    </section>
+  </div>
+
+  <div id="lang-hans" class="hidden" lang="zh-Hans">
+    <section>
+      <h2>它能做什么</h2>
+      <p>戴在手腕上的派对游戏。选一种玩法和 2–8 个球，就能在 Apple Watch 上看它们大乱斗。每局都不一样，大约 20 秒一局。把朋友的名字放到球上，让比赛决定谁请喝咖啡。</p>
+    </section>
+    <section>
+      <h2>8 种玩法</h2>
+      <ul>
+        <li><strong>抢线大战</strong> — 撞到别人的线就抢过来，线被抢光就出局</li>
+        <li><strong>断线大战</strong> — 把别人的线撞断</li>
+        <li><strong>领地战</strong> — 跑过的格子变成自己的颜色，地盘最大的赢</li>
+        <li><strong>道具领地战</strong> — 领地战加上加速、变大、炸弹道具</li>
+        <li><strong>攻击战</strong> — 捡剑、枪、盾和回血包</li>
+        <li><strong>武器球</strong> — 转动的武器，每打中一次就更强</li>
+        <li><strong>蜘蛛网</strong> — 粘住敌人、让敌人掉血的蛛丝</li>
+        <li><strong>逃出圆环</strong> — 最先冲出四层旋转圆环的赢</li>
+      </ul>
+    </section>
+    <section>
+      <h2>功能</h2>
+      <ul>
+        <li><strong>手表单独就能玩</strong> — 不需要 iPhone</li>
+        <li><strong>给球起名字</strong> — 手动输入或从通讯录选；比赛中能看到每个人的名字和实时排名</li>
+        <li><strong>iPhone 配套 App</strong> — 在大屏幕上玩；手表上的对局会自动同步过去</li>
+        <li><strong>对局视频</strong> — 把任意一局生成带音效的 9:16 竖屏视频，方便发到社交平台</li>
+        <li><strong>表盘小组件</strong> — 从表盘直接开一局</li>
+      </ul>
+      <p style="margin-top: 12px;">支持 Apple Watch 和 iPhone。游戏、记录和手表 App 全部免费。一次性购买（不是订阅）可以解锁分享和保存对局视频。</p>
+    </section>
+    <section>
+      <h2>隐私</h2>
+      <div class="highlight">
+        <p>开发者不收集任何数据。名字和对局记录只保存在你自己的设备上。</p>
+      </div>
+      <p style="margin-top: 12px;">查看完整的<a href="privacy-policy.html">隐私政策</a>。</p>
+    </section>
+    <section>
+      <h2>常见问题</h2>
+      <p><strong>比赛中手表屏幕熄灭了？</strong><br>抬起手腕，比赛会从暂停的地方继续。想让屏幕亮得久一点，可以在 Apple Watch 上打开 设置 › 显示与亮度 › 唤醒时长，选择 70 秒。</p>
+      <p></p>
+      <p><strong>手表上玩的对局怎么生成视频？</strong><br>在 iPhone 上安装腕上大乱斗。手表对局会自动同步，打开「记录」页，选中那一局，点分享或存到相册。</p>
+      <p></p>
+      <p><strong>我在另一台设备上买过完整版。</strong><br>打开付费页面，点「恢复购买」。</p>
+    </section>
+    <section>
+      <h2>支持</h2>
+      <p>有问题或建议？请发邮件至 <a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a>。</p>
+    </section>
+  </div>
+
+  <div id="lang-hant" class="hidden" lang="zh-Hant">
+    <section>
+      <h2>它能做什麼</h2>
+      <p>戴在手腕上的派對遊戲。選一種玩法和 2–8 顆球，就能在 Apple Watch 上看它們大亂鬥。每局都不一樣，大約 20 秒一局。把朋友的名字放到球上，讓比賽決定誰請喝咖啡。</p>
+    </section>
+    <section>
+      <h2>8 種玩法</h2>
+      <ul>
+        <li><strong>搶線大戰</strong> — 撞到別人的線就搶過來，線被搶光就出局</li>
+        <li><strong>斷線大戰</strong> — 把別人的線撞斷</li>
+        <li><strong>領地戰</strong> — 跑過的格子變成自己的顏色，地盤最大的贏</li>
+        <li><strong>道具領地戰</strong> — 領地戰加上加速、變大、炸彈道具</li>
+        <li><strong>攻擊戰</strong> — 撿劍、槍、盾和補血包</li>
+        <li><strong>武器球</strong> — 轉動的武器，每打中一次就更強</li>
+        <li><strong>蜘蛛網</strong> — 黏住敵人、讓敵人扣血的蛛絲</li>
+        <li><strong>逃出圓環</strong> — 最先衝出四層旋轉圓環的贏</li>
+      </ul>
+    </section>
+    <section>
+      <h2>功能</h2>
+      <ul>
+        <li><strong>手錶單獨就能玩</strong> — 不需要 iPhone</li>
+        <li><strong>幫球取名字</strong> — 手動輸入或從聯絡人選擇；比賽中能看到每個人的名字和即時排名</li>
+        <li><strong>iPhone 配套 App</strong> — 在大螢幕上玩；手錶上的對局會自動同步過去</li>
+        <li><strong>對局影片</strong> — 把任何一局產生帶音效的 9:16 直式影片，方便分享到社群</li>
+        <li><strong>錶面複雜功能</strong> — 從錶面直接開一局</li>
+      </ul>
+      <p style="margin-top: 12px;">支援 Apple Watch 和 iPhone。遊戲、紀錄和手錶 App 全部免費。一次性購買（不是訂閱）可以解鎖分享和儲存對局影片。</p>
+    </section>
+    <section>
+      <h2>隱私權</h2>
+      <div class="highlight">
+        <p>開發者不會收集任何資料。名字和對局紀錄只儲存在你自己的裝置上。</p>
+      </div>
+      <p style="margin-top: 12px;">查看完整的<a href="privacy-policy.html">隱私權政策</a>。</p>
+    </section>
+    <section>
+      <h2>常見問題</h2>
+      <p><strong>比賽中手錶螢幕熄滅了？</strong><br>抬起手腕，比賽會從暫停的地方繼續。想讓螢幕亮久一點，可以在 Apple Watch 上打開 設定 › 螢幕顯示與亮度 › 喚醒時間長度，選擇 70 秒。</p>
+      <p></p>
+      <p><strong>手錶上玩的對局要怎麼產生影片？</strong><br>在 iPhone 上安裝腕上大亂鬥。手錶對局會自動同步，打開「記錄」頁，選擇那一局，點分享或存到相簿。</p>
+      <p></p>
+      <p><strong>我在另一台裝置上買過完整版。</strong><br>打開付費頁面，點「回復購買」。</p>
+    </section>
+    <section>
+      <h2>支援</h2>
+      <p>有問題或建議？請寄信至 <a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a>。</p>
+    </section>
+  </div>
+
+  <div id="lang-ja" class="hidden" lang="ja">
+    <section>
+      <h2>概要</h2>
+      <p>手首で遊ぶパーティーゲーム。モードと 2〜8 個のボールを選ぶだけで、Apple Watch の上でボールたちが大乱闘。毎回違う展開で、1 試合は約 20 秒。友だちの名前をボールに付けて、コーヒーをおごる人を試合で決めましょう。</p>
+    </section>
+    <section>
+      <h2>8 つのモード</h2>
+      <ul>
+        <li><strong>ライン争奪戦</strong> — 相手のラインに触れると奪える。ラインがなくなると脱落</li>
+        <li><strong>ライン切り</strong> — 相手のラインを断ち切る</li>
+        <li><strong>陣取り</strong> — 通ったマスが自分の色に。一番広い陣地が勝ち</li>
+        <li><strong>アイテム陣取り</strong> — 加速・巨大化・爆弾アイテム付きの陣取り</li>
+        <li><strong>アタック</strong> — 剣・銃・盾・回復アイテムを拾って戦う</li>
+        <li><strong>武器ボール</strong> — 当てるたびに強くなる回転武器</li>
+        <li><strong>クモの巣</strong> — 敵をくっつけてダメージを与える糸</li>
+        <li><strong>リング脱出</strong> — 回転する 4 重のリングから最初に脱出したら勝ち</li>
+      </ul>
+    </section>
+    <section>
+      <h2>機能</h2>
+      <ul>
+        <li><strong>Apple Watch 単体で遊べる</strong> — iPhone は不要</li>
+        <li><strong>ボールに名前を付ける</strong> — 入力または連絡先から選択。試合中も名前とリアルタイム順位を表示</li>
+        <li><strong>iPhone アプリ</strong> — 大きな画面で遊べて、Watch の試合も自動で同期</li>
+        <li><strong>試合動画</strong> — どの試合も効果音付きの 9:16 縦型動画に。SNS にそのまま投稿</li>
+        <li><strong>文字盤のコンプリケーション</strong> — 文字盤からすぐに試合を開始</li>
+      </ul>
+      <p style="margin-top: 12px;">Apple Watch と iPhone に対応。ゲーム・履歴・Watch アプリはすべて無料。買い切り（サブスクリプションではありません）で試合動画の共有と保存が使えるようになります。</p>
+    </section>
+    <section>
+      <h2>プライバシー</h2>
+      <div class="highlight">
+        <p>開発者がデータを収集することはありません。名前と試合履歴はお使いのデバイスにのみ保存されます。</p>
+      </div>
+      <p style="margin-top: 12px;"><a href="privacy-policy.html">プライバシーポリシー</a>の全文はこちら。</p>
+    </section>
+    <section>
+      <h2>よくある質問</h2>
+      <p><strong>試合中に Watch の画面が消えてしまいます。</strong><br>手首を上げると、一時停止したところから試合が続きます。画面をもっと長く点灯させるには、Apple Watch の 設定 › 画面表示と明るさ › スリープ解除時間 で 70 秒を選んでください。</p>
+      <p></p>
+      <p><strong>Watch で遊んだ試合を動画にするには？</strong><br>iPhone に 手首で大乱闘 をインストールしてください。Watch の試合は自動で同期されます。「履歴」タブで試合を選び、共有または保存をタップします。</p>
+      <p></p>
+      <p><strong>別のデバイスでフルバージョンを購入しました。</strong><br>購入画面を開いて「購入を復元」をタップしてください。</p>
+    </section>
+    <section>
+      <h2>サポート</h2>
+      <p>ご質問・ご意見は <a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a> までお送りください。</p>
+    </section>
+  </div>
+
+  <footer>
+    <p><a href="privacy-policy.html">Privacy Policy · 隐私政策 · 隱私權政策 · プライバシーポリシー</a></p>
+    <p style="margin-top: 4px;">&copy; 2026 Zongzheng Wang</p>
+  </footer>
+</div>
+
+<script>
+const LANGS = ['en', 'hans', 'hant', 'ja'];
+const HTML_LANG = { en: 'en', hans: 'zh-Hans', hant: 'zh-Hant', ja: 'ja' };
+// App Store name per language
+const NAMES = {en: 'Wrist Brawl',hans: '腕上大乱斗',hant: '腕上大亂鬥',ja: '手首で大乱闘'};
+function switchLang(lang) {
+  document.getElementById('app-name').textContent = NAMES[lang];
+  document.title = NAMES[lang] + (lang === 'en' ? ' — Support' : ' — Wrist Brawl');
+  for (const l of LANGS) {
+    const on = l === lang;
+    document.getElementById('lang-' + l).classList.toggle('hidden', !on);
+    document.getElementById('subtitle-' + l).classList.toggle('hidden', !on);
+    document.getElementById('btn-' + l).classList.toggle('active', on);
+  }
+  document.documentElement.lang = HTML_LANG[lang];
+}
+// zh-TW / zh-HK / zh-MO / zh-Hant → Traditional; other zh → Simplified.
+function pickLang(nav) {
+  nav = (nav || '').toLowerCase();
+  if (nav.startsWith('zh')) return /hant|tw|hk|mo/.test(nav) ? 'hant' : 'hans';
+  if (nav.startsWith('ja')) return 'ja';
+  return 'en';
+}
+const initial = pickLang(navigator.language);
+if (initial !== 'en') switchLang(initial);
+</script>
+
+</body>
+</html>
