@@ -212,3 +212,45 @@ footer.site-footer { border-top: 1px solid var(--border); padding: 40px 0 56px; 
   .phone { border-radius: 20px; }
   .shots { grid-auto-columns: 64%; }
 }
+
+/* ---------- Article details (guides) ---------- */
+.breadcrumb a { color: var(--muted); }
+.breadcrumb a:hover { color: var(--accent-text); }
+.article-meta { color: var(--muted); font-size: 0.9rem !important; margin-bottom: 24px !important; }
+.article .lead { font-size: 1.15rem; color: var(--muted); margin-bottom: 20px; }
+.article ul, .article ol { padding-left: 1.4em; margin: 0 0 18px; }
+.article li { margin-bottom: 6px; }
+.article figure { margin: 24px 0; text-align: center; }
+.article figcaption { font-size: 0.88rem; color: var(--muted); margin-top: 10px; }
+.article .phone img { margin: 0; border-radius: 0; }
+.article .shot-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; max-width: 520px; margin: 28px auto; }
+.article .shot-pair figure { margin: 0; }
+.article figure.mac img { margin: 0 auto; border-radius: 12px; box-shadow: 0 12px 40px rgba(0,0,0,0.14); }
+.table-wrap { overflow-x: auto; margin: 16px 0 22px; -webkit-overflow-scrolling: touch; }
+.article table { border-collapse: collapse; width: 100%; background: var(--surface); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); font-size: 0.98rem; }
+.article th, .article td { padding: 10px 14px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+.article thead th { font-weight: 600; font-size: 0.9rem; color: var(--muted); }
+.article tbody th { font-weight: 600; }
+.article tbody tr:last-child th, .article tbody tr:last-child td { border-bottom: 0; }
+.article table.keypad { max-width: 420px; }
+.article .faq { margin-top: 8px; }
+.article .faq details { background: var(--surface); }
+.article .faq details p { margin: 10px 0 0; }
+.cta-box { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: 32px 24px; text-align: center; margin-top: 48px; }
+.cta-box img { width: 64px; height: 64px; border-radius: 14px; margin: 0 auto 14px !important; }
+.article .cta-box h2 { margin: 0 0 10px; }
+.cta-box p { color: var(--muted); max-width: 34em; margin: 0 auto 22px !important; font-size: 0.98rem !important; }
+.related { margin-top: 40px; }
+.article .related h2 { font-size: 1.15rem; margin: 0 0 10px; }
+.related ul { list-style: none; padding: 0; }
+.guide-list { list-style: none; padding: 0 !important; display: grid; gap: 14px; margin-top: 24px !important; }
+.guide-list li { margin: 0; }
+.guide-list a { display: block; background: var(--surface); border-radius: 14px; padding: 18px 22px; box-shadow: var(--shadow); color: var(--text); }
+.guide-list a:hover { text-decoration: none; box-shadow: 0 0 0 2px var(--accent); }
+.guide-list strong { display: block; font-size: 1.1rem; line-height: 1.35; margin-bottom: 4px; }
+.guide-list span { display: block; color: var(--muted); font-size: 0.95rem; }
+@media (max-width: 560px) {
+  .article { padding: 32px 0 48px; }
+  .article .shot-pair { gap: 12px; }
+  .article th, .article td { padding: 8px 10px; }
+}
