@@ -3,335 +3,362 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SendEveryone</title>
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    line-height: 1.7;
-    color: #1d1d1f;
-    background: #f5f5f7;
+<title>SendEveryone – Send One iMessage or Email to Many Contacts on iPhone</title>
+<meta name="description" content="Group text without typing every name: tick people in your contacts and Messages or Mail opens with everyone filled in. Groups save themselves, To/Cc/Bcc per email, iCloud sync. Free, no ads, no tracking.">
+<link rel="canonical" href="https://willwangzz.github.io/app-pages/sendeveryone/">
+<link rel="alternate" hreflang="en" href="https://willwangzz.github.io/app-pages/sendeveryone/">
+<link rel="alternate" hreflang="zh-Hans" href="https://willwangzz.github.io/app-pages/sendeveryone/zh/">
+<link rel="alternate" hreflang="zh-Hant" href="https://willwangzz.github.io/app-pages/sendeveryone/zh-hant/">
+<link rel="alternate" hreflang="ja" href="https://willwangzz.github.io/app-pages/sendeveryone/ja/">
+<link rel="alternate" hreflang="x-default" href="https://willwangzz.github.io/app-pages/sendeveryone/">
+<meta name="apple-itunes-app" content="app-id=1014864662">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="/app-pages/sendeveryone/icon.png">
+<link rel="apple-touch-icon" href="/app-pages/sendeveryone/icon.png">
+<meta name="author" content="Zongzheng Wang">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SendEveryone">
+<meta property="og:title" content="SendEveryone – Group iMessage &amp; email, fast">
+<meta property="og:description" content="Group text without typing every name: tick people in your contacts and Messages or Mail opens with everyone filled in. Groups save themselves, To/Cc/Bcc per email, iCloud sync. Free, no ads, no tracking.">
+<meta property="og:url" content="https://willwangzz.github.io/app-pages/sendeveryone/">
+<meta property="og:image" content="https://willwangzz.github.io/app-pages/sendeveryone/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SendEveryone – Group iMessage &amp; email, fast">
+<meta name="twitter:description" content="Group text without typing every name: tick people in your contacts and Messages or Mail opens with everyone filled in. Groups save themselves, To/Cc/Bcc per email, iCloud sync. Free, no ads, no tracking.">
+<meta name="twitter:image" content="https://willwangzz.github.io/app-pages/sendeveryone/img/og-en.jpg">
+<link rel="stylesheet" href="/app-pages/sendeveryone/assets/site.css">
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "SendEveryone",
+    "alternateName": [
+      "一斉送信 - SendEveryone",
+      "简单群发",
+      "簡單群發"
+    ],
+    "url": "https://willwangzz.github.io/app-pages/sendeveryone/",
+    "description": "Group text without typing every name: tick people in your contacts and Messages or Mail opens with everyone filled in. Groups save themselves, To/Cc/Bcc per email, iCloud sync. Free, no ads, no tracking.",
+    "inLanguage": "en",
+    "applicationCategory": "CommunicationApplication",
+    "applicationSubCategory": "Productivity",
+    "operatingSystem": "iOS 26.0 or later, iPadOS 26.0 or later",
+    "downloadUrl": "https://apps.apple.com/app/id1014864662",
+    "installUrl": "https://apps.apple.com/app/id1014864662",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "image": "https://willwangzz.github.io/app-pages/sendeveryone/icon.png",
+    "screenshot": [
+      "https://willwangzz.github.io/app-pages/sendeveryone/img/en-01-contacts.jpg",
+      "https://willwangzz.github.io/app-pages/sendeveryone/img/en-02-search.jpg",
+      "https://willwangzz.github.io/app-pages/sendeveryone/img/en-03-groups.jpg",
+      "https://willwangzz.github.io/app-pages/sendeveryone/img/en-04-group-detail.jpg",
+      "https://willwangzz.github.io/app-pages/sendeveryone/img/en-05-cc-bcc.jpg",
+      "https://willwangzz.github.io/app-pages/sendeveryone/img/en-06-shared-group.jpg"
+    ],
+    "featureList": [
+      "Pick people fast",
+      "Sends the right way",
+      "Groups save themselves",
+      "To, Cc or Bcc per address",
+      "Share a group",
+      "Syncs with your iCloud",
+      "iPhone, iPad & iPhone Duo",
+      "Private by design",
+      "Four languages"
+    ],
+    "author": {
+      "@type": "Person",
+      "name": "Zongzheng Wang"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "en",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I send one message to many people on iPhone?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Open SendEveryone, tick the people you want in the Contacts tab and tap Send iMessage. Messages opens with every recipient already in the To field. Type your message and tap Send. The recipients are saved as a group so you can message them again later in one tap."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it send one group message or separate messages?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "One group message. If any phone number is selected, everyone goes into a single conversation in Messages, so everyone sees who it went to and replies go to the whole group. Messages decides whether it goes as iMessage, or as SMS/MMS/RCS if someone isn’t using iMessage. SendEveryone can’t send separate one-to-one messages. If you need to keep recipients private, send an email with everyone in Bcc."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why do I still tap Send in Messages?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "iOS doesn’t allow apps to send messages on their own. SendEveryone fills in the recipients; you write the message and send it yourself."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Will recipients see each other?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In a group message everyone sees all recipients. For email, put recipients in Bcc to keep addresses private — tap the To/Cc/Bcc button next to each address."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I choose between iMessage and Mail for an email group?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. When a group has only email addresses, use the button next to Send to switch between iMessage and Mail. The group remembers your choice."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I share a group with someone?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Open the group and tap the share button, then send it by Messages, Mail or AirDrop. The other person opens the file in SendEveryone and taps Add. People already in their contacts show up with their own names."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where are my groups stored? Is it free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "SendEveryone is free, with no account, no ads and no tracking. Groups are stored on your device and synced through your own private iCloud. The developer can’t see them."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which devices does it work on?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "iPhone, iPad and iPhone Duo with iOS or iPadOS 26 or later. Version 3.2 adds Macs with Apple silicon — on a Mac, iMessage opens the Messages app with everyone filled in."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "My groups from the old version are gone.",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Version 3.0 is a complete rewrite with a new storage format, so groups from version 2.x could not be carried over. Please recreate them — just pick the people and send once."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happened to the Apple Watch app?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The Apple Watch app was retired with version 3.0. SendEveryone now runs on iPhone, iPad and iPhone Duo (and Mac from version 3.2)."
+        }
+      }
+    ]
   }
-  .container {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 48px 24px 80px;
-  }
-  header {
-    text-align: center;
-    margin-bottom: 48px;
-  }
-  header img {
-    width: 96px;
-    height: 96px;
-    border-radius: 22px;
-    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
-    margin-bottom: 16px;
-  }
-  header h1 {
-    font-size: 2rem;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-  }
-  header p {
-    margin-top: 8px;
-    color: #6e6e73;
-    font-size: 0.95rem;
-  }
-  .lang-toggle {
-    display: flex;
-    justify-content: center;
-    gap: 8px;
-    margin-bottom: 40px;
-  }
-  .lang-toggle button {
-    padding: 8px 20px;
-    border: 1.5px solid #d2d2d7;
-    border-radius: 20px;
-    background: #fff;
-    font-size: 0.9rem;
-    cursor: pointer;
-    transition: all 0.2s;
-  }
-  .lang-toggle button.active {
-    background: #1d1d1f;
-    color: #fff;
-    border-color: #1d1d1f;
-  }
-  .lang-toggle button:hover:not(.active) {
-    border-color: #1d1d1f;
-  }
-  section {
-    background: #fff;
-    border-radius: 16px;
-    padding: 32px;
-    margin-bottom: 24px;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
-  }
-  section h2 {
-    font-size: 1.2rem;
-    font-weight: 600;
-    margin-bottom: 12px;
-  }
-  section p, section ul {
-    color: #424245;
-    font-size: 0.95rem;
-  }
-  section ul {
-    padding-left: 20px;
-    margin-top: 8px;
-  }
-  section ul li {
-    margin-bottom: 6px;
-  }
-  .highlight {
-    background: #f0fdf4;
-    border-left: 4px solid #22c55e;
-    padding: 16px 20px;
-    border-radius: 0 12px 12px 0;
-    margin-top: 12px;
-  }
-  .highlight p {
-    color: #166534;
-    font-weight: 500;
-  }
-  footer {
-    text-align: center;
-    color: #86868b;
-    font-size: 0.85rem;
-    margin-top: 48px;
-  }
-  footer a {
-    color: #6e6e73;
-  }
-  a { color: #0066cc; text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .hidden { display: none; }
-</style>
+]
+</script>
 </head>
 <body>
 
-<div class="container">
-  <header>
-    <img src="icon.png" alt="SendEveryone icon">
-    <h1 id="app-name">SendEveryone</h1>
-    <p id="subtitle-en">Group iMessage &amp; Email Fast</p>
-    <p id="subtitle-hans" class="hidden">一键群发 iMessage 和邮件</p>
-    <p id="subtitle-hant" class="hidden">一鍵群發 iMessage 和郵件</p>
-    <p id="subtitle-ja" class="hidden">iMessage・メールをまとめて送信</p>
-  </header>
-
-  <div class="lang-toggle">
-    <button id="btn-en" class="active" onclick="switchLang('en')">English</button>
-    <button id="btn-hans" onclick="switchLang('hans')">简体中文</button>
-    <button id="btn-hant" onclick="switchLang('hant')">繁體中文</button>
-    <button id="btn-ja" onclick="switchLang('ja')">日本語</button>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/app-pages/sendeveryone/"><img src="/app-pages/sendeveryone/icon.png" alt="" width="32" height="32">SendEveryone</a>
+    <nav class="topnav" aria-label="Main">
+      <a class="hide-sm" href="#features">Features</a>
+      <a class="hide-sm" href="#faq">FAQ</a>
+      <a class="hide-sm" href="#support">Support</a>
+      <a class="get-link" href="https://apps.apple.com/app/id1014864662">Get the app</a>
+    </nav>
   </div>
+</header>
+<nav class="langbar" aria-label="Language">
+  <div class="wrap"><span class="label">Language</span><a href="/app-pages/sendeveryone/" hreflang="en" lang="en" aria-current="true">English</a> <a href="/app-pages/sendeveryone/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> <a href="/app-pages/sendeveryone/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> <a href="/app-pages/sendeveryone/ja/" hreflang="ja" lang="ja">日本語</a></div>
+</nav>
 
-  <div id="lang-en" lang="en">
-    <section>
-      <h2>What it does</h2>
-      <p>Sending an iMessage or email to many people means adding recipients one by one. SendEveryone lets you tick people right in your contacts and opens Apple’s Messages or Mail with everyone already filled in. Each send is saved as a group, so next time it’s one tap.</p>
-    </section>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <img class="hero-icon" src="/app-pages/sendeveryone/icon.png" alt="SendEveryone app icon" width="88" height="88">
+        <p class="eyebrow">SendEveryone · for iPhone, iPad & iPhone Duo</p>
+        <h1>Send one iMessage or email to <span class="nw">everyone</span> — without typing every name.</h1>
+        <p class="lead">Tick the people you want right in your contacts, tap Send, and Apple’s Messages or Mail opens with everyone already filled in. Every send is saved as a group, so next time it’s one tap.</p>
+        <div class="cta-row">
+          <a class="appstore-btn" href="https://apps.apple.com/app/id1014864662" aria-label="Download SendEveryone on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
+        </div>
+        <p class="meta"><span>Free</span><span>No account</span><span>No ads or tracking</span></p>
+      </div>
+      <div class="hero-shots">
+        <figure>
+          <div class="phone"><img src="/app-pages/sendeveryone/img/en-01-contacts.jpg" alt="SendEveryone screenshot: Tick people in your contacts" width="552" height="1200"></div>
+          <figcaption>Tick people in your contacts</figcaption>
+        </figure>
+        <figure>
+          <div class="phone"><img src="/app-pages/sendeveryone/img/en-04-group-detail.jpg" alt="SendEveryone screenshot: Next time: open the group, tap Send" width="552" height="1200"></div>
+          <figcaption>Next time: open the group, tap Send</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
 
-    <section>
+  <section class="block alt" id="why">
+    <div class="wrap narrow">
+      <h2>Messaging a whole group on iPhone is slower than it should be</h2>
+      <p>Messages and Mail make you add recipients one at a time. For the team, the class parents or the family, that means typing the same names again and again — and hoping you didn’t forget anyone.</p>
+      <ul class="problem-list">
+        <li>Adding 15 people to the <strong>To</strong> field one by one, every time</li>
+        <li>Contacts lists work, but you have to build and maintain each list by hand first</li>
+        <li>Easy to leave someone out, or to put everyone’s email address in To when you meant Bcc</li>
+      </ul>
+      <p style="margin-top:18px"><strong>The fix:</strong> SendEveryone turns your contacts into a checklist. Pick people once; they become a group you can message again in one tap.</p>
+    </div>
+  </section>
+
+  <section class="block" id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><h3>Tick people</h3><p>Open the Contacts tab and tick phone numbers or email addresses. Search by name, number or email, with an A–Z index.</p></li>
+        <li><h3>Tap Send</h3><p>Tap <strong>Send iMessage</strong> or <strong>Send Email</strong>. Messages or Mail opens with everyone filled in — write your message and send it yourself.</p></li>
+        <li><h3>Send again in one tap</h3><p>The recipients are saved as a group automatically. Next time, open it in the Groups tab and tap Send.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="features">
+    <div class="wrap">
       <h2>Features</h2>
-      <ul>
-        <li><strong>Pick from your contacts</strong> — search by name, pinyin, initials, number or email; A–Z index</li>
-        <li><strong>Smart send</strong> — if any phone number is selected it goes out as one iMessage; all-email selections can go as iMessage or Mail</li>
-        <li><strong>Groups saved automatically</strong> — after you send (or save a draft); the same people never make a duplicate group. Rename and edit any time</li>
-        <li><strong>Default for email groups</strong> — choose iMessage or Mail per group with the button next to Send</li>
-        <li><strong>Share a group</strong> — send it by Messages, Mail or AirDrop; the other person opens it in SendEveryone and gets the same group</li>
-        <li><strong>Email To / Cc / Bcc</strong> — choose how each address is included</li>
-        <li><strong>iCloud sync</strong> — groups sync across your iPhone and iPad through your own iCloud</li>
-      </ul>
-      <p style="margin-top: 12px;">Available for iPhone, iPad, iPhone Duo and Macs with Apple silicon. On a Mac, iMessage opens the Messages app with everyone filled in. The Apple Watch app has been retired as of version 3.0.</p>
-    </section>
-
-    <section>
-      <h2>Privacy</h2>
-      <div class="highlight">
-        <p>No data is collected by the developer. Your groups are stored on your device and in your own private iCloud.</p>
+      <div class="features">
+        <div class="feature"><div class="ico" aria-hidden="true">👆</div><h3>Pick people fast</h3><p>Your whole contact list with an A–Z index. Search by name, number or email — Chinese names also by pinyin or initials. Show phone numbers, emails, or both.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">💬</div><h3>Sends the right way</h3><p>If any phone number is selected, everyone goes into one group message in Messages. Only email addresses? Choose iMessage or Mail with the button next to Send.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">👥</div><h3>Groups save themselves</h3><p>After you send (or save a draft) the recipients become a group. The same people never make a duplicate. Rename, add or remove people any time.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">✉️</div><h3>To, Cc or Bcc per address</h3><p>Put each email address in To, Cc or Bcc with one tap — handy for keeping a mailing list private.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">📤</div><h3>Share a group</h3><p>Send a group by Messages, Mail or AirDrop. The other person opens it in SendEveryone and gets the same group in one tap.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">☁️</div><h3>Syncs with your iCloud</h3><p>Groups sync across your devices through your own private iCloud. No sign-up needed.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">📱</div><h3>iPhone, iPad & iPhone Duo</h3><p>On iPad and iPhone Duo, see everyone you’ve picked side by side with your contacts. Mac support (Apple silicon) comes with version 3.2.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">🔒</div><h3>Private by design</h3><p>No account, no ads, no analytics. The developer collects nothing. You always review and send the message yourself.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">🌐</div><h3>Four languages</h3><p>English, Simplified Chinese, Traditional Chinese and Japanese.</p></div>
       </div>
-      <p style="margin-top: 12px;">Read the full <a href="privacy-policy.html">Privacy Policy</a>.</p>
-    </section>
+    </div>
+  </section>
 
-    <section>
-      <h2>FAQ</h2>
-      <p><strong>Why do I still tap Send in Messages?</strong><br>iOS doesn’t allow apps to send messages on their own. SendEveryone fills in the recipients; you write the message and send it yourself.</p>
-      <p></p>
-      <p><strong>My groups from the old version are gone.</strong><br>Version 3.0 is a complete rewrite with a new storage format, so groups from version 2.x could not be carried over. Please recreate them — just pick the people and send once.</p>
-      <p></p>
-      <p><strong>Will recipients see each other?</strong><br>In a group iMessage everyone sees all recipients. For email, put recipients in Bcc to keep addresses private.</p>
-    </section>
+  <section class="block alt" id="screenshots">
+    <div class="wrap">
+      <h2>Screenshots</h2>
+      <div class="shots">
+        <figure><div class="phone"><img src="/app-pages/sendeveryone/img/en-01-contacts.jpg" alt="SendEveryone screenshot: Tick people right in your contacts" width="552" height="1200" loading="lazy"></div><figcaption>Tick people right in your contacts</figcaption></figure>
+        <figure><div class="phone"><img src="/app-pages/sendeveryone/img/en-02-search.jpg" alt="SendEveryone screenshot: Search by name, number or email" width="552" height="1200" loading="lazy"></div><figcaption>Search by name, number or email</figcaption></figure>
+        <figure><div class="phone"><img src="/app-pages/sendeveryone/img/en-03-groups.jpg" alt="SendEveryone screenshot: Every send becomes a group" width="552" height="1200" loading="lazy"></div><figcaption>Every send becomes a group</figcaption></figure>
+        <figure><div class="phone"><img src="/app-pages/sendeveryone/img/en-04-group-detail.jpg" alt="SendEveryone screenshot: Open a group, tap Send" width="552" height="1200" loading="lazy"></div><figcaption>Open a group, tap Send</figcaption></figure>
+        <figure><div class="phone"><img src="/app-pages/sendeveryone/img/en-05-cc-bcc.jpg" alt="SendEveryone screenshot: To, Cc or Bcc for each email" width="552" height="1200" loading="lazy"></div><figcaption>To, Cc or Bcc for each email</figcaption></figure>
+        <figure><div class="phone"><img src="/app-pages/sendeveryone/img/en-06-shared-group.jpg" alt="SendEveryone screenshot: Add a group someone shared with you" width="552" height="1200" loading="lazy"></div><figcaption>Add a group someone shared with you</figcaption></figure>
+      </div>
+      <figure class="ipad-shot">
+        <img src="/app-pages/sendeveryone/img/en-ipad.jpg" alt="SendEveryone screenshot: On iPad, your selection sits right next to your contacts" width="1440" height="1080" loading="lazy">
+        <figcaption>On iPad, your selection sits right next to your contacts</figcaption>
+      </figure>
+    </div>
+  </section>
 
-    <section>
+  <section class="block" id="privacy">
+    <div class="wrap narrow">
+      <h2>Your contacts stay yours</h2>
+      <div class="highlight">The developer collects no data. Your groups are stored on your device and in your own private iCloud.</div>
+      <ul class="checklist">
+        <li>No account or sign-in</li>
+        <li>No ads, analytics or tracking</li>
+        <li>Messages and emails are sent by Apple’s Messages and Mail — never by the app</li>
+      </ul>
+      <p>Read the full <a href="/app-pages/sendeveryone/privacy-policy.html">Privacy Policy</a>.</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="faq">
+    <div class="wrap narrow">
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details open><summary>How do I send one message to many people on iPhone?</summary><p>Open SendEveryone, tick the people you want in the Contacts tab and tap Send iMessage. Messages opens with every recipient already in the To field. Type your message and tap Send. The recipients are saved as a group so you can message them again later in one tap.</p></details>
+        <details open><summary>Does it send one group message or separate messages?</summary><p>One group message. If any phone number is selected, everyone goes into a single conversation in Messages, so everyone sees who it went to and replies go to the whole group. Messages decides whether it goes as iMessage, or as SMS/MMS/RCS if someone isn’t using iMessage. SendEveryone can’t send separate one-to-one messages. If you need to keep recipients private, send an email with everyone in Bcc.</p></details>
+        <details><summary>Why do I still tap Send in Messages?</summary><p>iOS doesn’t allow apps to send messages on their own. SendEveryone fills in the recipients; you write the message and send it yourself.</p></details>
+        <details><summary>Will recipients see each other?</summary><p>In a group message everyone sees all recipients. For email, put recipients in Bcc to keep addresses private — tap the To/Cc/Bcc button next to each address.</p></details>
+        <details><summary>Can I choose between iMessage and Mail for an email group?</summary><p>Yes. When a group has only email addresses, use the button next to Send to switch between iMessage and Mail. The group remembers your choice.</p></details>
+        <details><summary>How do I share a group with someone?</summary><p>Open the group and tap the share button, then send it by Messages, Mail or AirDrop. The other person opens the file in SendEveryone and taps Add. People already in their contacts show up with their own names.</p></details>
+        <details><summary>Where are my groups stored? Is it free?</summary><p>SendEveryone is free, with no account, no ads and no tracking. Groups are stored on your device and synced through your own private iCloud. The developer can’t see them.</p></details>
+        <details><summary>Which devices does it work on?</summary><p>iPhone, iPad and iPhone Duo with iOS or iPadOS 26 or later. Version 3.2 adds Macs with Apple silicon — on a Mac, iMessage opens the Messages app with everyone filled in.</p></details>
+        <details><summary>My groups from the old version are gone.</summary><p>Version 3.0 is a complete rewrite with a new storage format, so groups from version 2.x could not be carried over. Please recreate them — just pick the people and send once.</p></details>
+        <details><summary>What happened to the Apple Watch app?</summary><p>The Apple Watch app was retired with version 3.0. SendEveryone now runs on iPhone, iPad and iPhone Duo (and Mac from version 3.2).</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block final-cta" id="download">
+    <div class="wrap narrow">
+      <img src="/app-pages/sendeveryone/icon.png" alt="" width="80" height="80">
+      <h2>Message your group in seconds</h2>
+      <p>Free for iPhone, iPad and iPhone Duo. Requires iOS 26 or later.</p>
+      <a class="appstore-btn" href="https://apps.apple.com/app/id1014864662" aria-label="Download SendEveryone on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
+    </div>
+  </section>
+
+  <section class="block alt" id="support">
+    <div class="wrap narrow">
       <h2>Support</h2>
-      <p>Questions or feedback? Email <a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a>.</p>
-    </section>
-  </div>
-
-  <div id="lang-hans" class="hidden" lang="zh-Hans">
-    <section>
-      <h2>它能做什么</h2>
-      <p>给很多人发 iMessage 或邮件时，要一个个添加收件人，很麻烦。SendEveryone 让你直接在通讯录里勾选，然后打开苹果自带的信息或邮件，收件人已经全部填好。每次发送都会自动存成群组，下次点一下就能再发。</p>
-    </section>
-
-    <section>
-      <h2>功能</h2>
-      <ul>
-        <li><strong>从通讯录勾选</strong> — 可按姓名、拼音、首字母、号码或邮箱搜索，带 A–Z 索引</li>
-        <li><strong>自动选择发送方式</strong> — 只要选了电话号码，就合成一条 iMessage 发送；全是邮箱时可以选 iMessage 或邮件</li>
-        <li><strong>自动保存群组</strong> — 发送（或存草稿）后自动保存；同样的人不会重复建群组，随时可以改名和编辑</li>
-        <li><strong>邮箱群组默认方式</strong> — 每个群组可设默认用 iMessage 或邮件，用发送旁边的按钮切换</li>
-        <li><strong>分享群组</strong> — 通过信息、邮件或隔空投送发给别人，对方用简单群发打开就能得到同样的群组</li>
-        <li><strong>邮件收件人 / 抄送 / 密送</strong> — 每个邮箱可单独设置</li>
-        <li><strong>iCloud 同步</strong> — 群组通过你自己的 iCloud 在 iPhone 和 iPad 之间同步</li>
-      </ul>
-      <p style="margin-top: 12px;">支持 iPhone、iPad、iPhone Duo 和搭载 Apple 芯片的 Mac。在 Mac 上发 iMessage 会打开“信息”App，收件人已全部填好。从 3.0 版起不再提供 Apple Watch 应用。</p>
-    </section>
-
-    <section>
-      <h2>隐私</h2>
-      <div class="highlight">
-        <p>开发者不收集任何数据。群组只保存在你的设备和你自己的 iCloud 里。</p>
+      <div class="support-box">
+        <p>Questions, bugs or feature ideas? Email <a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a> — I read every message.</p>
+        <ul>
+          <li>Answers to common questions: <a href="#faq">FAQ</a></li>
+          <li>How your data is handled: <a href="/app-pages/sendeveryone/privacy-policy.html">Privacy Policy</a></li>
+        </ul>
       </div>
-      <p style="margin-top: 12px;">查看完整的<a href="privacy-policy.html">隐私政策</a>。</p>
-    </section>
+    </div>
+  </section>
+</main>
 
-    <section>
-      <h2>常见问题</h2>
-      <p><strong>为什么还要在信息里点发送？</strong><br>iOS 不允许 App 自己发送消息。SendEveryone 帮你填好收件人，内容由你编写并亲自发送。</p>
-      <p></p>
-      <p><strong>旧版本的群组不见了？</strong><br>3.0 是全新重写的版本，数据格式不同，2.x 的群组无法迁移。请重新勾选这些人发送一次，就会自动存成群组。</p>
-      <p></p>
-      <p><strong>收件人能看到彼此吗？</strong><br>群发 iMessage 时所有收件人互相可见。发邮件时可以把收件人设为密送（Bcc）来保护地址。</p>
-    </section>
-
-    <section>
-      <h2>支持</h2>
-      <p>有问题或建议？请发邮件至 <a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a>。</p>
-    </section>
-  </div>
-
-  <div id="lang-hant" class="hidden" lang="zh-Hant">
-    <section>
-      <h2>它能做什麼</h2>
-      <p>傳 iMessage 或郵件給很多人時，要一個個加入收件人，很麻煩。SendEveryone 讓你直接在聯絡人裡勾選，然後打開 Apple 內建的訊息或郵件，收件人已經全部填好。每次傳送都會自動存成群組，下次點一下就能再傳。</p>
-    </section>
-
-    <section>
-      <h2>功能</h2>
-      <ul>
-        <li><strong>從聯絡人勾選</strong> — 可依姓名、拼音、首字母、號碼或電子郵件搜尋，附 A–Z 索引</li>
-        <li><strong>自動選擇傳送方式</strong> — 只要選了電話號碼，就合成一則 iMessage 傳送；全是電子郵件時可以選 iMessage 或郵件</li>
-        <li><strong>自動儲存群組</strong> — 傳送（或儲存草稿）後自動儲存；同樣的人不會重複建立群組，隨時可以重新命名和編輯</li>
-        <li><strong>郵件群組預設方式</strong> — 每個群組可設定預設用 iMessage 或郵件，用傳送旁邊的按鈕切換</li>
-        <li><strong>分享群組</strong> — 透過訊息、郵件或 AirDrop 傳給別人，對方用簡單群發打開就能得到同樣的群組</li>
-        <li><strong>郵件收件者 / 副本 / 密件副本</strong> — 每個電子郵件地址可個別設定</li>
-        <li><strong>iCloud 同步</strong> — 群組透過你自己的 iCloud 在 iPhone 和 iPad 之間同步</li>
-      </ul>
-      <p style="margin-top: 12px;">支援 iPhone、iPad、iPhone Duo 和搭載 Apple 晶片的 Mac。在 Mac 上傳 iMessage 會打開「訊息」App，收件人已全部填好。自 3.0 版起不再提供 Apple Watch App。</p>
-    </section>
-
-    <section>
-      <h2>隱私權</h2>
-      <div class="highlight">
-        <p>開發者不會收集任何資料。群組只儲存在你的裝置和你自己的 iCloud 中。</p>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <nav aria-label="SendEveryone">
+        <h2>SendEveryone</h2>
+        <ul>
+          <li><a href="/app-pages/sendeveryone/">Home</a></li>
+          <li><a href="https://apps.apple.com/app/id1014864662">Download on the App Store</a></li>
+          <li><a href="/app-pages/sendeveryone/privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Support</h2>
+        <ul>
+          <li><a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a></li>
+        </ul>
       </div>
-      <p style="margin-top: 12px;">查看完整的<a href="privacy-policy.html">隱私權政策</a>。</p>
-    </section>
-
-    <section>
-      <h2>常見問題</h2>
-      <p><strong>為什麼還要在訊息裡點傳送？</strong><br>iOS 不允許 App 自行傳送訊息。SendEveryone 幫你填好收件人，內容由你撰寫並親自傳送。</p>
-      <p></p>
-      <p><strong>舊版本的群組不見了？</strong><br>3.0 是全新重寫的版本，資料格式不同，2.x 的群組無法移轉。請重新勾選這些人傳送一次，就會自動存成群組。</p>
-      <p></p>
-      <p><strong>收件人看得到彼此嗎？</strong><br>群組 iMessage 中所有收件人互相可見。傳郵件時可以把收件人設為密件副本（Bcc）來保護地址。</p>
-    </section>
-
-    <section>
-      <h2>支援</h2>
-      <p>有問題或建議？請寄信至 <a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a>。</p>
-    </section>
-  </div>
-
-  <div id="lang-ja" class="hidden" lang="ja">
-    <section>
-      <h2>概要</h2>
-      <p>大勢に iMessage やメールを送るとき、宛先を一人ずつ追加するのは手間です。SendEveryone なら連絡先でそのまま選ぶだけで、宛先を入力済みの Apple 標準のメッセージ／メール画面が開きます。送信するたびにグループとして保存されるので、次回はワンタップです。</p>
-    </section>
-
-    <section>
-      <h2>機能</h2>
-      <ul>
-        <li><strong>連絡先から選択</strong> — 名前・ピンイン・頭文字・電話番号・メールで検索、A–Z インデックス付き</li>
-        <li><strong>送信方法を自動判断</strong> — 電話番号が含まれていれば 1 通の iMessage として送信。メールのみの場合は iMessage かメールを選択</li>
-        <li><strong>グループを自動保存</strong> — 送信（または下書き保存）後に自動保存。同じ宛先で重複したグループは作られません。名前の変更や編集もいつでも可能</li>
-        <li><strong>メールグループの既定の送信方法</strong> — グループごとに iMessage かメールを設定。送信ボタン横のボタンで切り替え</li>
-        <li><strong>グループを共有</strong> — メッセージ、メール、AirDrop で送ると、相手も SendEveryone で開いて同じグループを使えます</li>
-        <li><strong>メールの To / Cc / Bcc</strong> — アドレスごとに設定可能</li>
-        <li><strong>iCloud 同期</strong> — グループはご自身の iCloud を通じて iPhone と iPad の間で同期</li>
-      </ul>
-      <p style="margin-top: 12px;">iPhone、iPad、iPhone Duo、Apple シリコン搭載の Mac に対応。Mac では iMessage を送るとメッセージ App が宛先入力済みで開きます。バージョン 3.0 より Apple Watch アプリは提供を終了しました。</p>
-    </section>
-
-    <section>
-      <h2>プライバシー</h2>
-      <div class="highlight">
-        <p>開発者がデータを収集することはありません。グループはお使いのデバイスとご自身の iCloud にのみ保存されます。</p>
+      <div>
+        <h2>Language</h2>
+        <ul>
+          <li><a href="/app-pages/sendeveryone/" hreflang="en" lang="en">English</a></li>
+          <li><a href="/app-pages/sendeveryone/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+          <li><a href="/app-pages/sendeveryone/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+          <li><a href="/app-pages/sendeveryone/ja/" hreflang="ja" lang="ja">日本語</a></li>
+        </ul>
       </div>
-      <p style="margin-top: 12px;"><a href="privacy-policy.html">プライバシーポリシー</a>の全文はこちら。</p>
-    </section>
-
-    <section>
-      <h2>よくある質問</h2>
-      <p><strong>なぜメッセージ画面で送信をタップする必要があるのですか？</strong><br>iOS ではアプリが自動でメッセージを送信することはできません。SendEveryone は宛先を入力し、本文の作成と送信はご自身で行います。</p>
-      <p></p>
-      <p><strong>旧バージョンのグループが消えました。</strong><br>3.0 は全面的に作り直したバージョンで保存形式が異なるため、2.x のグループは引き継げません。同じ宛先を選んで一度送信すれば、自動でグループとして保存されます。</p>
-      <p></p>
-      <p><strong>受信者同士はお互いが見えますか？</strong><br>グループ iMessage では全員が表示されます。メールの場合は Bcc を使うとアドレスを非公開にできます。</p>
-    </section>
-
-    <section>
-      <h2>サポート</h2>
-      <p>ご質問・ご意見は <a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a> までお送りください。</p>
-    </section>
+    </div>
+    <p class="copyright">&copy; 2026 Zongzheng Wang</p>
   </div>
-
-  <footer>
-    <p><a href="privacy-policy.html">Privacy Policy · 隐私政策 · 隱私權政策 · プライバシーポリシー</a></p>
-    <p style="margin-top: 4px;">&copy; 2026 Zongzheng Wang</p>
-  </footer>
-</div>
-
-<script>
-const LANGS = ['en', 'hans', 'hant', 'ja'];
-const HTML_LANG = { en: 'en', hans: 'zh-Hans', hant: 'zh-Hant', ja: 'ja' };
-// App Store name per language
-const NAMES = { en: 'SendEveryone', hans: '简单群发', hant: '簡單群發', ja: '一斉送信 - SendEveryone' };
-function switchLang(lang) {
-  document.getElementById('app-name').textContent = NAMES[lang];
-  document.title = NAMES[lang] + (lang === 'en' ? ' — Support' : ' — SendEveryone');
-  for (const l of LANGS) {
-    const on = l === lang;
-    document.getElementById('lang-' + l).classList.toggle('hidden', !on);
-    document.getElementById('subtitle-' + l).classList.toggle('hidden', !on);
-    document.getElementById('btn-' + l).classList.toggle('active', on);
-  }
-  document.documentElement.lang = HTML_LANG[lang];
-}
-// zh-TW / zh-HK / zh-MO / zh-Hant → Traditional; other zh → Simplified.
-function pickLang(nav) {
-  nav = (nav || '').toLowerCase();
-  if (nav.startsWith('zh')) return /hant|tw|hk|mo/.test(nav) ? 'hant' : 'hans';
-  if (nav.startsWith('ja')) return 'ja';
-  return 'en';
-}
-const initial = pickLang(navigator.language);
-if (initial !== 'en') switchLang(initial);
-</script>
+</footer>
 
 </body>
 </html>
