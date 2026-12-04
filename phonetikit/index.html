@@ -3,212 +3,304 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PhonetiKit 正音</title>
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    line-height: 1.7;
-    color: #1d1d1f;
-    background: #f5f5f7;
+<title>PhonetiKit – Fix Chinese Contacts Sorting Under # on iPhone &amp; Mac</title>
+<meta name="description" content="Chinese contacts all stuck under “#” on an English iPhone, iPad or Mac? PhonetiKit adds pinyin phonetic names in one tap to restore A–Z sorting, handles polyphonic surnames, and works 100% offline.">
+<link rel="canonical" href="https://willwangzz.github.io/app-pages/phonetikit/">
+<link rel="alternate" hreflang="en" href="https://willwangzz.github.io/app-pages/phonetikit/">
+<link rel="alternate" hreflang="zh-Hans" href="https://willwangzz.github.io/app-pages/phonetikit/zh/">
+<link rel="alternate" hreflang="x-default" href="https://willwangzz.github.io/app-pages/phonetikit/">
+<meta name="apple-itunes-app" content="app-id=6761170515">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="/app-pages/phonetikit/icon.png">
+<link rel="apple-touch-icon" href="/app-pages/phonetikit/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PhonetiKit – 正音">
+<meta property="og:title" content="PhonetiKit – Fix Chinese contacts stuck under “#”">
+<meta property="og:description" content="Chinese contacts all stuck under “#” on an English iPhone, iPad or Mac? PhonetiKit adds pinyin phonetic names in one tap to restore A–Z sorting, handles polyphonic surnames, and works 100% offline.">
+<meta property="og:url" content="https://willwangzz.github.io/app-pages/phonetikit/">
+<meta property="og:image" content="https://willwangzz.github.io/app-pages/phonetikit/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PhonetiKit – Fix Chinese contacts stuck under “#”">
+<meta name="twitter:description" content="Chinese contacts all stuck under “#” on an English iPhone, iPad or Mac? PhonetiKit adds pinyin phonetic names in one tap to restore A–Z sorting, handles polyphonic surnames, and works 100% offline.">
+<meta name="twitter:image" content="https://willwangzz.github.io/app-pages/phonetikit/img/og-en.jpg">
+<link rel="stylesheet" href="/app-pages/phonetikit/assets/site.css">
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "PhonetiKit - 正音",
+    "alternateName": [
+      "PhonetiKit",
+      "正音"
+    ],
+    "url": "https://willwangzz.github.io/app-pages/phonetikit/",
+    "description": "Chinese contacts all stuck under “#” on an English iPhone, iPad or Mac? PhonetiKit adds pinyin phonetic names in one tap to restore A–Z sorting, handles polyphonic surnames, and works 100% offline.",
+    "inLanguage": "en",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "iOS 16.0 or later, iPadOS 16.0 or later, macOS 13.0 or later",
+    "downloadUrl": "https://apps.apple.com/app/id6761170515",
+    "installUrl": "https://apps.apple.com/app/id6761170515",
+    "image": "https://willwangzz.github.io/app-pages/phonetikit/icon.png",
+    "screenshot": [
+      "https://willwangzz.github.io/app-pages/phonetikit/img/en-1-scan-list.jpg",
+      "https://willwangzz.github.io/app-pages/phonetikit/img/en-2-polyphonic-picker.jpg",
+      "https://willwangzz.github.io/app-pages/phonetikit/img/en-3-preview.jpg",
+      "https://willwangzz.github.io/app-pages/phonetikit/img/en-4-audit.jpg"
+    ],
+    "featureList": [
+      "Smart scan & batch update",
+      "Polyphonic surnames",
+      "Polyphonic audit",
+      "Phonetic audit & Fix Formatting",
+      "T9 search on the Phone keypad",
+      "Multiple accounts",
+      "Shortcuts automation",
+      "Company & mixed names",
+      "iPhone, iPad & Mac"
+    ],
+    "author": {
+      "@type": "Person",
+      "name": "Zongzheng Wang"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "en",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why are my Chinese contacts all under “#” on iPhone?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "When the iPhone’s language isn’t Chinese, Contacts can’t place Chinese characters in the A–Z index, so names without a phonetic name are grouped under “#”. Adding pinyin to the Phonetic First Name and Phonetic Last Name fields gives each contact a letter to sort by. PhonetiKit fills those fields in for you."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my contact data safe?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. PhonetiKit processes everything on your device. It makes no network requests, uses no third-party SDKs and collects no data. It only reads names and writes the phonetic name fields of your contacts."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does PhonetiKit handle polyphonic characters (多音字)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Common polyphonic surnames such as 单 (Shan), 曾 (Zeng), 翟 (Zhai) and 区 (Ou) are recognised and fixed automatically. When a name contains another character with more than one reading, PhonetiKit flags it and suggests a reading for you to confirm. Polyphonic Audit can also check pinyin you added earlier."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I search Chinese contacts with T9 on the Phone keypad?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. After PhonetiKit writes pinyin to your contacts, you can type a contact’s pinyin on the number keypad in the iPhone Phone app to find them."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does PhonetiKit work on Mac?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. PhonetiKit is a universal purchase: buy it once and use it on iPhone, iPad and Mac. It requires iOS 16 or later, or macOS 13 or later."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can new contacts get pinyin automatically?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. In the Shortcuts app, search for “PhonetiKit” to find the “Add Pinyin to Contacts” action. It runs without opening the app, and you can set up a personal automation to run it regularly. If a name needs you to choose a reading, you’ll be asked to open PhonetiKit to confirm."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is it a subscription?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. PhonetiKit is a one-time purchase with no subscription and no in-app purchases."
+        }
+      }
+    ]
   }
-  .container {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 48px 24px 80px;
-  }
-  header {
-    text-align: center;
-    margin-bottom: 48px;
-  }
-  header img {
-    width: 96px;
-    height: 96px;
-    border-radius: 22px;
-    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
-    margin-bottom: 16px;
-  }
-  header h1 {
-    font-size: 2rem;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-  }
-  header p {
-    margin-top: 8px;
-    color: #6e6e73;
-    font-size: 0.95rem;
-  }
-  .lang-toggle {
-    display: flex;
-    justify-content: center;
-    gap: 8px;
-    margin-bottom: 40px;
-  }
-  .lang-toggle button {
-    padding: 8px 20px;
-    border: 1.5px solid #d2d2d7;
-    border-radius: 20px;
-    background: #fff;
-    font-size: 0.9rem;
-    cursor: pointer;
-    transition: all 0.2s;
-  }
-  .lang-toggle button.active {
-    background: #1d1d1f;
-    color: #fff;
-    border-color: #1d1d1f;
-  }
-  .lang-toggle button:hover:not(.active) {
-    border-color: #1d1d1f;
-  }
-  section {
-    background: #fff;
-    border-radius: 16px;
-    padding: 32px;
-    margin-bottom: 24px;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
-  }
-  section h2 {
-    font-size: 1.2rem;
-    font-weight: 600;
-    margin-bottom: 12px;
-  }
-  section p, section ul {
-    color: #424245;
-    font-size: 0.95rem;
-  }
-  section ul {
-    padding-left: 20px;
-    margin-top: 8px;
-  }
-  section ul li {
-    margin-bottom: 6px;
-  }
-  .highlight {
-    background: #f0fdf4;
-    border-left: 4px solid #22c55e;
-    padding: 16px 20px;
-    border-radius: 0 12px 12px 0;
-    margin-top: 12px;
-  }
-  .highlight p {
-    color: #166534;
-    font-weight: 500;
-  }
-  footer {
-    text-align: center;
-    color: #86868b;
-    font-size: 0.85rem;
-    margin-top: 48px;
-  }
-  footer a {
-    color: #6e6e73;
-  }
-  a { color: #0066cc; text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .hidden { display: none; }
-</style>
+]
+</script>
 </head>
 <body>
 
-<div class="container">
-  <header>
-    <img src="icon.png" alt="PhonetiKit icon">
-    <h1>PhonetiKit 正音</h1>
-    <p id="subtitle-en">Fix Chinese contact sorting</p>
-    <p id="subtitle-zh" class="hidden">让中文联系人按拼音正确排序</p>
-  </header>
-
-  <div class="lang-toggle">
-    <button id="btn-en" class="active" onclick="switchLang('en')">English</button>
-    <button id="btn-zh" onclick="switchLang('zh')">中文</button>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/app-pages/phonetikit/"><img src="/app-pages/phonetikit/icon.png" alt="" width="32" height="32">PhonetiKit – 正音</a>
+    <nav class="topnav" aria-label="Main">
+      <a class="hide-sm" href="#features">Features</a>
+      <a class="hide-sm" href="#faq">FAQ</a>
+      <a class="lang-link" href="https://willwangzz.github.io/app-pages/phonetikit/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
+      <a class="get-link" href="https://apps.apple.com/app/id6761170515">Get the app</a>
+    </nav>
   </div>
+</header>
 
-  <!-- English -->
-  <div id="lang-en">
-    <section>
-      <h2>What it does</h2>
-      <p>When your device language isn't Chinese, Chinese contacts lose their A–Z order and all end up under "#". PhonetiKit adds Mandarin pinyin to their phonetic name fields, so they sort correctly in Contacts, Phone and Messages across your Apple devices.</p>
-    </section>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <img class="hero-icon" src="/app-pages/phonetikit/icon.png" alt="PhonetiKit app icon" width="88" height="88">
+        <p class="eyebrow">PhonetiKit – 正音 · for iPhone, iPad & Mac</p>
+        <h1>Chinese contacts all under “#”? Get your <span class="nw">A–Z</span> back.</h1>
+        <p class="lead">When your iPhone, iPad or Mac isn’t set to Chinese, every Chinese name in Contacts piles up under “#”. PhonetiKit adds pinyin to the Phonetic Name fields in one tap, so they sort <span class="nw">A–Z</span> again in Contacts, Phone and Messages.</p>
+        <div class="cta-row">
+          <a class="appstore-btn" href="https://apps.apple.com/app/id6761170515" aria-label="Download PhonetiKit on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
+        </div>
+        <p class="meta"><span>One-time purchase</span><span>No subscription</span><span>100% on-device</span></p>
+      </div>
+      <div class="compare">
+        <figure>
+          <div class="phone"><img src="/app-pages/phonetikit/img/before-contacts.jpg" alt="iPhone Contacts in English with Chinese names grouped under #" width="552" height="1200"></div>
+          <figcaption>Before: everyone under “#”</figcaption>
+        </figure>
+        <figure>
+          <div class="phone"><img src="/app-pages/phonetikit/img/after-contacts.jpg" alt="iPhone Contacts with Chinese names sorted A–Z after adding pinyin" width="552" height="1200"></div>
+          <figcaption class="after">After: sorted <span class="nw">A–Z</span> by pinyin</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
 
-    <section>
+  <section class="block alt" id="why">
+    <div class="wrap narrow">
+      <h2>Why are Chinese contacts stuck under “#”?</h2>
+      <p>iOS and macOS sort contacts by the letters of their name. With the system language set to English (or any non-Chinese language), Chinese characters have no <span class="nw">A–Z</span> letter to sort by, so every Chinese contact without a phonetic name lands in the “#” section at the bottom of the list.</p>
+      <p>The fix is to fill in each contact’s <strong>Phonetic First Name</strong> and <strong>Phonetic Last Name</strong> with pinyin. Doing that by hand for hundreds of contacts is painful — PhonetiKit does it for your whole address book at once.</p>
+    </div>
+  </section>
+
+  <section class="block" id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><h3>Scan</h3><p>PhonetiKit finds every Chinese contact that is missing pinyin, across all your accounts.</p></li>
+        <li><h3>Review</h3><p>Preview each change. Names with polyphonic characters are flagged so you can confirm the reading.</p></li>
+        <li><h3>Apply</h3><p>Tap Apply Pinyin. Your contacts are sorted <span class="nw">A–Z</span> right away, on every device that syncs them.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="features">
+    <div class="wrap">
       <h2>Features</h2>
-      <ul>
-        <li><strong>Smart scan</strong> — finds Chinese contacts that are missing pinyin</li>
-        <li><strong>Preview first</strong> — review every change before anything is written</li>
-        <li><strong>Polyphonic characters</strong> — flags characters with more than one reading (曾, 单, 柏…) and suggests the right one</li>
-        <li><strong>Phonetic audit</strong> — browse, search and edit pinyin you already have</li>
-        <li><strong>Company names</strong> — handles contacts that only have an organization</li>
-      </ul>
-      <p style="margin-top: 12px;">Available for iPhone, iPad and Mac. Optimized for iPhone Duo.</p>
-    </section>
-
-    <section>
-      <h2>Privacy</h2>
-      <div class="highlight">
-        <p>Everything happens on your device. No data is collected, uploaded or shared.</p>
+      <div class="features">
+        <div class="feature"><div class="ico" aria-hidden="true">⚡️</div><h3>Smart scan & batch update</h3><p>Detects contacts missing phonetic names and adds pinyin to all of them in one tap, after you preview the changes.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">🈶</div><h3>Polyphonic surnames</h3><p>Knows that 单 is Shan, 曾 is Zeng, 翟 is Zhai and 区 is Ou as surnames. Other characters with several readings are flagged for you to pick.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">🔍</div><h3>Polyphonic audit</h3><p>Scans pinyin you already have for likely wrong readings and fixes them. Confirmed names aren’t flagged again.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">✏️</div><h3>Phonetic audit & Fix Formatting</h3><p>Browse, search and edit existing pinyin, or tidy it into one capitalised syllable per character (Haijun → Hai Jun) in one tap.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">🔢</div><h3>T9 search on the Phone keypad <span class="tag">NEW</span></h3><p>Once pinyin is written, you can find Chinese contacts by typing their pinyin on the Phone app’s number keypad.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">🗂️</div><h3>Multiple accounts</h3><p>iCloud, Gmail, Exchange and other accounts are shown separately, and each contact card gets its pinyin.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">🤖</div><h3>Shortcuts automation</h3><p>The “Add Pinyin to Contacts” action runs without opening the app — set an automation to fix new contacts on a schedule.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">🏢</div><h3>Company & mixed names</h3><p>Handles company-only contacts and names that mix Chinese and English.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">💻</div><h3>iPhone, iPad & Mac</h3><p>One purchase works on all three. English and Simplified Chinese interface.</p></div>
       </div>
-      <p style="margin-top: 12px;">Read the full <a href="privacy-policy.html">Privacy Policy</a>.</p>
-    </section>
+    </div>
+  </section>
 
-    <section>
-      <h2>Support</h2>
-      <p>Questions or feedback? Email <a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a>.</p>
-    </section>
-  </div>
-
-  <!-- 中文 -->
-  <div id="lang-zh" class="hidden">
-    <section>
-      <h2>它能做什么</h2>
-      <p>当设备语言不是中文时，中文联系人会失去 A–Z 排序，全部挤到「#」下面。正音为这些联系人的注音字段添加普通话拼音，让它们在你所有 Apple 设备的通讯录、电话和信息里都能正确排序。</p>
-    </section>
-
-    <section>
-      <h2>功能</h2>
-      <ul>
-        <li><strong>智能扫描</strong> — 找出缺少拼音的中文联系人</li>
-        <li><strong>先预览再写入</strong> — 每一项修改都可以先检查确认</li>
-        <li><strong>多音字识别</strong> — 标出有多个读音的字（曾、单、柏……），并推荐正确读音</li>
-        <li><strong>审查拼音</strong> — 浏览、搜索并修改已有的拼音</li>
-        <li><strong>公司联系人</strong> — 支持只有公司名的联系人</li>
-      </ul>
-      <p style="margin-top: 12px;">支持 iPhone、iPad 和 Mac，已适配 iPhone Duo。</p>
-    </section>
-
-    <section>
-      <h2>隐私</h2>
-      <div class="highlight">
-        <p>所有处理都在你的设备上完成，不收集、不上传、不分享任何数据。</p>
+  <section class="block alt" id="screenshots">
+    <div class="wrap">
+      <h2>Screenshots</h2>
+      <div class="shots">
+        <figure><div class="phone"><img src="/app-pages/phonetikit/img/en-1-scan-list.jpg" alt="PhonetiKit screenshot: Scan: every contact missing pinyin" width="552" height="1200" loading="lazy"></div><figcaption>Scan: every contact missing pinyin</figcaption></figure>
+        <figure><div class="phone"><img src="/app-pages/phonetikit/img/en-2-polyphonic-picker.jpg" alt="PhonetiKit screenshot: Pick the right reading for 多音字" width="552" height="1200" loading="lazy"></div><figcaption>Pick the right reading for 多音字</figcaption></figure>
+        <figure><div class="phone"><img src="/app-pages/phonetikit/img/en-3-preview.jpg" alt="PhonetiKit screenshot: Preview before writing" width="552" height="1200" loading="lazy"></div><figcaption>Preview before writing</figcaption></figure>
+        <figure><div class="phone"><img src="/app-pages/phonetikit/img/en-4-audit.jpg" alt="PhonetiKit screenshot: Audit and edit existing pinyin" width="552" height="1200" loading="lazy"></div><figcaption>Audit and edit existing pinyin</figcaption></figure>
       </div>
-      <p style="margin-top: 12px;">查看完整的<a href="privacy-policy.html">隐私政策</a>。</p>
-    </section>
+      <figure class="mac-shot">
+        <img src="/app-pages/phonetikit/img/mac-en.jpg" alt="PhonetiKit for Mac showing Chinese contacts with suggested pinyin" width="1440" height="900" loading="lazy">
+        <figcaption>PhonetiKit on Mac</figcaption>
+      </figure>
+    </div>
+  </section>
 
-    <section>
-      <h2>支持</h2>
-      <p>有问题或建议？请发邮件至 <a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a>。</p>
-    </section>
+  <section class="block" id="privacy">
+    <div class="wrap narrow">
+      <h2>Your contacts never leave your device</h2>
+      <div class="highlight">Everything happens on your device. No data is collected, uploaded or shared.</div>
+      <ul class="checklist">
+        <li>100% local processing</li>
+        <li>No network requests whatsoever</li>
+        <li>No third-party SDKs, no analytics, no tracking</li>
+      </ul>
+      <p>Read the full <a href="/app-pages/phonetikit/privacy-policy.html">Privacy Policy</a>.</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="faq">
+    <div class="wrap narrow">
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details open><summary>Why are my Chinese contacts all under “#” on iPhone?</summary><p>When the iPhone’s language isn’t Chinese, Contacts can’t place Chinese characters in the <span class="nw">A–Z</span> index, so names without a phonetic name are grouped under “#”. Adding pinyin to the Phonetic First Name and Phonetic Last Name fields gives each contact a letter to sort by. PhonetiKit fills those fields in for you.</p></details>
+        <details open><summary>Is my contact data safe?</summary><p>Yes. PhonetiKit processes everything on your device. It makes no network requests, uses no third-party SDKs and collects no data. It only reads names and writes the phonetic name fields of your contacts.</p></details>
+        <details><summary>How does PhonetiKit handle polyphonic characters (多音字)?</summary><p>Common polyphonic surnames such as 单 (Shan), 曾 (Zeng), 翟 (Zhai) and 区 (Ou) are recognised and fixed automatically. When a name contains another character with more than one reading, PhonetiKit flags it and suggests a reading for you to confirm. Polyphonic Audit can also check pinyin you added earlier.</p></details>
+        <details><summary>Can I search Chinese contacts with T9 on the Phone keypad?</summary><p>Yes. After PhonetiKit writes pinyin to your contacts, you can type a contact’s pinyin on the number keypad in the iPhone Phone app to find them.</p></details>
+        <details><summary>Does PhonetiKit work on Mac?</summary><p>Yes. PhonetiKit is a universal purchase: buy it once and use it on iPhone, iPad and Mac. It requires iOS 16 or later, or macOS 13 or later.</p></details>
+        <details><summary>Can new contacts get pinyin automatically?</summary><p>Yes. In the Shortcuts app, search for “PhonetiKit” to find the “Add Pinyin to Contacts” action. It runs without opening the app, and you can set up a personal automation to run it regularly. If a name needs you to choose a reading, you’ll be asked to open PhonetiKit to confirm.</p></details>
+        <details><summary>Is it a subscription?</summary><p>No. PhonetiKit is a one-time purchase with no subscription and no in-app purchases.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block final-cta" id="download">
+    <div class="wrap narrow">
+      <img src="/app-pages/phonetikit/icon.png" alt="" width="80" height="80">
+      <h2>Fix your contacts in under a minute</h2>
+      <p>One-time purchase for iPhone, iPad and Mac. Requires iOS 16+ or macOS 13+.</p>
+      <a class="appstore-btn" href="https://apps.apple.com/app/id6761170515" aria-label="Download PhonetiKit on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
+      <p class="support" id="support">Questions or feedback? Email <a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <nav aria-label="PhonetiKit">
+        <h2>PhonetiKit</h2>
+        <ul>
+          <li><a href="/app-pages/phonetikit/">Home</a></li>
+          <li><a href="https://apps.apple.com/app/id6761170515">Download on the App Store</a></li>
+          <li><a href="/app-pages/phonetikit/privacy-policy.html">Privacy Policy</a></li>
+        </ul>
+      </nav>
+      <!-- Guides / 教程: remove the hidden attribute and add links once the first article is live, e.g.
+           <li><a href="/app-pages/phonetikit/guides/your-article/">Article title</a></li> -->
+      <nav class="footer-guides" aria-label="Guides" hidden>
+        <h2>Guides</h2>
+        <ul>
+        </ul>
+      </nav>
+      <div>
+        <h2>Support</h2>
+        <ul>
+          <li><a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Language</h2>
+        <ul>
+          <li><a href="/app-pages/phonetikit/" hreflang="en" lang="en">English</a></li>
+          <li><a href="/app-pages/phonetikit/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Zongzheng Wang</p>
   </div>
-
-  <footer>
-    <p><a href="privacy-policy.html">Privacy Policy · 隐私政策</a></p>
-    <p style="margin-top: 4px;">&copy; 2026 Zongzheng Wang</p>
-  </footer>
-</div>
-
-<script>
-function switchLang(lang) {
-  const en = lang === 'en';
-  document.getElementById('lang-en').classList.toggle('hidden', !en);
-  document.getElementById('lang-zh').classList.toggle('hidden', en);
-  document.getElementById('subtitle-en').classList.toggle('hidden', !en);
-  document.getElementById('subtitle-zh').classList.toggle('hidden', en);
-  document.getElementById('btn-en').classList.toggle('active', en);
-  document.getElementById('btn-zh').classList.toggle('active', !en);
-  document.documentElement.lang = en ? 'en' : 'zh-Hans';
-}
-if ((navigator.language || '').toLowerCase().startsWith('zh')) switchLang('zh');
-</script>
+</footer>
 
 </body>
 </html>
