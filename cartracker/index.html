@@ -3,220 +3,394 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>OdoSnap 里程拍拍 — Support</title>
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    line-height: 1.7;
-    color: #1d1d1f;
-    background: #f5f5f7;
+<title>OdoSnap – NZ 90-Day &amp; AU 12-Week Vehicle Logbook App for iPhone</title>
+<meta name="description" content="Snap the odometer, check the reading, done. OdoSnap keeps your NZ 90-day or AU 12-week vehicle logbook on iPhone: trips from readings, business-use percentage, PDF and CSV for your accountant. No account.">
+<link rel="canonical" href="https://willwangzz.github.io/app-pages/cartracker/">
+<link rel="alternate" hreflang="en" href="https://willwangzz.github.io/app-pages/cartracker/">
+<link rel="alternate" hreflang="zh-Hans" href="https://willwangzz.github.io/app-pages/cartracker/zh/">
+<link rel="alternate" hreflang="x-default" href="https://willwangzz.github.io/app-pages/cartracker/">
+<meta name="apple-itunes-app" content="app-id=6815576366">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="/app-pages/cartracker/icon.png">
+<link rel="apple-touch-icon" href="/app-pages/cartracker/icon.png">
+<meta name="author" content="Zongzheng Wang">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OdoSnap">
+<meta property="og:title" content="OdoSnap – your vehicle logbook, one odometer photo at a time">
+<meta property="og:description" content="Snap the odometer, check the reading, done. OdoSnap keeps your NZ 90-day or AU 12-week vehicle logbook on iPhone: trips from readings, business-use percentage, PDF and CSV for your accountant. No account.">
+<meta property="og:url" content="https://willwangzz.github.io/app-pages/cartracker/">
+<meta property="og:image" content="https://willwangzz.github.io/app-pages/cartracker/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OdoSnap – your vehicle logbook, one odometer photo at a time">
+<meta name="twitter:description" content="Snap the odometer, check the reading, done. OdoSnap keeps your NZ 90-day or AU 12-week vehicle logbook on iPhone: trips from readings, business-use percentage, PDF and CSV for your accountant. No account.">
+<meta name="twitter:image" content="https://willwangzz.github.io/app-pages/cartracker/img/og-en.jpg">
+<link rel="stylesheet" href="/app-pages/cartracker/assets/site.css">
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "OdoSnap",
+    "alternateName": [
+      "里程拍拍",
+      "OdoSnap 里程拍拍"
+    ],
+    "url": "https://willwangzz.github.io/app-pages/cartracker/",
+    "description": "Snap the odometer, check the reading, done. OdoSnap keeps your NZ 90-day or AU 12-week vehicle logbook on iPhone: trips from readings, business-use percentage, PDF and CSV for your accountant. No account.",
+    "inLanguage": "en",
+    "applicationCategory": "BusinessApplication",
+    "applicationSubCategory": "Vehicle logbook",
+    "operatingSystem": "iOS 17.0 or later",
+    "downloadUrl": "https://apps.apple.com/app/id6815576366",
+    "installUrl": "https://apps.apple.com/app/id6815576366",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "NZD"
+    },
+    "image": "https://willwangzz.github.io/app-pages/cartracker/icon.png",
+    "screenshot": [
+      "https://willwangzz.github.io/app-pages/cartracker/img/en-1-capture.jpg",
+      "https://willwangzz.github.io/app-pages/cartracker/img/en-2-history.jpg",
+      "https://willwangzz.github.io/app-pages/cartracker/img/en-3-reports.jpg",
+      "https://willwangzz.github.io/app-pages/cartracker/img/en-4-pdf.jpg",
+      "https://willwangzz.github.io/app-pages/cartracker/img/en-5-parking.jpg"
+    ],
+    "featureList": [
+      "Reads the odometer for you",
+      "Trips from your readings",
+      "NZ 90-day & AU 12-week periods",
+      "Business-use percentage",
+      "PDF & CSV export",
+      "Late entries are marked",
+      "Parking spots",
+      "Reminders",
+      "iCloud sync",
+      "No account",
+      "More than one car",
+      "English & 简体中文"
+    ],
+    "author": {
+      "@type": "Person",
+      "name": "Zongzheng Wang"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "en",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Does reading the odometer need an internet connection?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The photo is read on your iPhone and is never uploaded. On some iPhones OdoSnap offers an optional recognition model download (about 650 MB); that download needs an internet connection once, the reading itself doesn’t."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I have to check every reading?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, and that’s by design. OdoSnap suggests a reading; you look at it before saving. If it’s wrong, tap the number to fix it or type it in. The logbook is your record, so the final number is always yours."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where is my data stored?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "On your iPhone and in your own iCloud (your private iCloud database). There is no account and no server of ours holding your logbook — the developer can’t see it."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "I got a new iPhone. Will my records come across?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sign in to the same iCloud account and turn on iCloud for OdoSnap; records sync from your own iCloud (the first sync can take a few minutes). You can also make a full backup file in Settings › Data › Data management and restore it later."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there an Android version?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Not yet. An Android version is expected in 2027. For now OdoSnap runs on iPhone with iOS 17 or later."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I hand the logbook straight to IRD or the ATO?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "OdoSnap records the details listed in section DE 7 of the Income Tax Act 2007 (NZ) and section 28-125 of the Income Tax Assessment Act 1997 (AU), and exports them as a PDF or CSV. It is not approved or endorsed by Inland Revenue or the ATO, and whether — and how much — you can claim depends on your situation. Give the export to your accountant and ask them."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does driving from home to my office count as business?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Usually not. Both Inland Revenue and the ATO treat travel between home and your regular workplace as private, with limited exceptions such as carrying bulky tools or itinerant work. Mark those trips as Private. See Is driving to work a business trip?"
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I cancel my subscription?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "In iPhone Settings › your name › Subscriptions, or in OdoSnap Settings › Subscription › Manage Subscription. Cancel at least 24 hours before the end of the current period to avoid the next renewal."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What happens to my records if my subscription ends?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "They stay. You can still view, edit and export everything — PDF, CSV and full backups. Only adding new records needs OdoSnap Pro."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which languages and iPhones are supported?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "English and Simplified Chinese, on iPhone with iOS 17 or later. The PDF and CSV can be exported in English whatever language the app is in."
+        }
+      }
+    ]
   }
-  .container {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 48px 24px 80px;
-  }
-  header {
-    text-align: center;
-    margin-bottom: 48px;
-  }
-  header img {
-    width: 96px;
-    height: 96px;
-    border-radius: 22px;
-    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
-    margin-bottom: 16px;
-  }
-  header h1 {
-    font-size: 2rem;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-  }
-  header p {
-    margin-top: 8px;
-    color: #6e6e73;
-    font-size: 0.95rem;
-  }
-  .lang-toggle {
-    display: flex;
-    justify-content: center;
-    gap: 8px;
-    margin-bottom: 40px;
-  }
-  .lang-toggle button {
-    padding: 8px 20px;
-    border: 1.5px solid #d2d2d7;
-    border-radius: 20px;
-    background: #fff;
-    font-size: 0.9rem;
-    cursor: pointer;
-    transition: all 0.2s;
-  }
-  .lang-toggle button.active {
-    background: #1d1d1f;
-    color: #fff;
-    border-color: #1d1d1f;
-  }
-  .lang-toggle button:hover:not(.active) {
-    border-color: #1d1d1f;
-  }
-  section {
-    background: #fff;
-    border-radius: 16px;
-    padding: 32px;
-    margin-bottom: 24px;
-    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
-  }
-  section h2 {
-    font-size: 1.2rem;
-    font-weight: 600;
-    margin-bottom: 12px;
-  }
-  section p, section ul {
-    color: #424245;
-    font-size: 0.95rem;
-  }
-  section ul {
-    padding-left: 20px;
-    margin-top: 8px;
-  }
-  section ul li {
-    margin-bottom: 6px;
-  }
-  .highlight {
-    background: #f0fdf4;
-    border-left: 4px solid #22c55e;
-    padding: 16px 20px;
-    border-radius: 0 12px 12px 0;
-    margin-top: 12px;
-  }
-  .highlight p {
-    color: #166534;
-    font-weight: 500;
-  }
-  footer {
-    text-align: center;
-    color: #86868b;
-    font-size: 0.85rem;
-    margin-top: 48px;
-  }
-  footer a {
-    color: #6e6e73;
-  }
-  a { color: #0066cc; text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .hidden { display: none; }
-</style>
+]
+</script>
 </head>
 <body>
 
-<div class="container">
-  <header>
-    <img src="icon.png" alt="OdoSnap icon">
-    <h1>OdoSnap 里程拍拍</h1>
-    <p id="subtitle-en">Mileage logbook &amp; trip tracker</p>
-    <p id="subtitle-zh" class="hidden">行车日志 · 拍照识别里程表</p>
-  </header>
-
-  <div class="lang-toggle">
-    <button id="btn-en" class="active" onclick="switchLang('en')">English</button>
-    <button id="btn-zh" onclick="switchLang('zh')">中文</button>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/app-pages/cartracker/"><img src="/app-pages/cartracker/icon.png" alt="" width="32" height="32">OdoSnap</a>
+    <nav class="topnav" aria-label="Main">
+      <a class="hide-sm" href="#features">Features</a>
+      <a class="hide-sm" href="#faq">FAQ</a>
+      <a class="hide-sm" href="#support">Support</a>
+      <a href="/app-pages/cartracker/guides/">Guides</a>
+      <a class="get-link" href="https://apps.apple.com/app/id6815576366">Get the app</a>
+    </nav>
   </div>
+</header>
+<nav class="langbar" aria-label="Language">
+  <div class="wrap"><span class="label">Language</span><a href="/app-pages/cartracker/" hreflang="en" lang="en" aria-current="true">English</a> <a href="/app-pages/cartracker/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div>
+</nav>
 
-  <!-- English -->
-  <div id="lang-en">
-    <section>
-      <h2>What it does</h2>
-      <p>OdoSnap keeps a vehicle logbook for New Zealand (90-day) and Australia (12-week). Take a photo of the odometer, check the reading the app suggests, and save. Readings become trips, and Reports shows your business-use percentage and exports a PDF logbook or CSV.</p>
-    </section>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <img class="hero-icon" src="/app-pages/cartracker/icon.png" alt="OdoSnap app icon" width="88" height="88">
+        <p class="eyebrow">OdoSnap 里程拍拍 · vehicle logbook for iPhone</p>
+        <h1>Your vehicle logbook, one <span class="nw">odometer photo</span> at a time.</h1>
+        <p class="lead">Snap the dashboard, check the number OdoSnap reads for you, and save. Readings turn into trips, and your NZ 90-day or AU 12-week logbook comes together as a PDF you can hand to your accountant.</p>
+        <div class="cta-row">
+          <a class="appstore-btn" href="https://apps.apple.com/app/id6815576366" aria-label="Download OdoSnap on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
+        </div>
+        <p class="meta"><span>Free odometer reading</span> <span>1-week Pro trial</span> <span>No account</span></p>
+      </div>
+      <div class="hero-shots">
+        <figure><div class="phone"><img src="/app-pages/cartracker/img/en-1-capture.jpg" alt="OdoSnap screenshot: Snap the odometer, check, save" width="552" height="1200"></div><figcaption>Snap the odometer, check, save</figcaption></figure>
+        <figure><div class="phone"><img src="/app-pages/cartracker/img/en-3-reports.jpg" alt="OdoSnap screenshot: Business-use percentage for the period" width="552" height="1200"></div><figcaption>Business-use percentage for the period</figcaption></figure>
+      </div>
+    </div>
+  </section>
 
-    <section>
+  <section class="block alt" id="why">
+    <div class="wrap narrow">
+      <h2>A notebook in the glovebox and a guess at month-end</h2>
+      <p>A logbook only works if you write down the odometer every time you set off and arrive. In real life that means a pen that doesn’t work, a missed entry on a busy day, and an evening at the end of the month rebuilding trips from your calendar.</p>
+      <ul class="problem-list">
+        <li>Writing the odometer reading at every stop — and forgetting half the time</li>
+        <li>Rebuilding a week of trips from memory, maps and your calendar</li>
+        <li>Adding up kilometres and working out the business percentage by hand</li>
+      </ul>
+      <p style="margin-top:18px"><strong>The fix:</strong> OdoSnap turns each stop into one photo. It reads the odometer for you, joins the readings into trips and does the adding up. You check each number and mark each trip.</p>
+    </div>
+  </section>
+
+  <section class="block" id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><h3>Snap the odometer</h3><p>Tap <strong>Clock-in</strong> and take a photo of the dashboard. OdoSnap reads the number on your iPhone; you check it, fix it if needed, and save.</p></li>
+        <li><h3>Mark the trip</h3><p>Your next reading closes the trip and works out the distance. Mark it <strong>Business</strong> or <strong>Private</strong> and add a purpose.</p></li>
+        <li><h3>Hand over the report</h3><p><strong>Reports</strong> shows the business-use percentage for your logbook period. Export a PDF logbook or CSV and send it to your accountant.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="features">
+    <div class="wrap">
+      <h2>Features</h2>
+      <div class="features">
+        <div class="feature"><div class="ico" aria-hidden="true">📷</div><h3>Reads the odometer for you</h3><p>Take a photo or pick one from your library. OdoSnap suggests the reading, right on your iPhone. You confirm it — tap to fix it or type it in.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">🔗</div><h3>Trips from your readings</h3><p>Each departure and arrival becomes a trip with the distance worked out. Mark it business or private, choose a purpose, add a note.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">📅</div><h3>NZ 90-day & AU 12-week periods</h3><p>Start a logbook period and see how far through it you are, e.g. “Day 25 of 90”. Its length follows the rules you pick: 90 days for New Zealand, 12 weeks for Australia.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">📊</div><h3>Business-use percentage</h3><p>Business kilometres from your trips against the total from the odometer, for the month, the quarter or the logbook period.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">📄</div><h3>PDF & CSV export</h3><p>A PDF logbook with dates, places, odometer readings, distance, category, purpose and when each entry was made. CSV for spreadsheets.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">✍️</div><h3>Late entries are marked</h3><p>OdoSnap spots a possible missing trip (an arrival followed by a departure somewhere else) and lets you fill it in. Entries added after the fact are labelled “Added later”, also in the export.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">📍</div><h3>Parking spots</h3><p>Save the places you go often — home, the office, a client site. Within 200 m, the place fills itself in when you clock in.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">⏰</div><h3>Reminders</h3><p>A reminder at the time you usually leave, plus reminders before your logbook period ends and when it’s due to be redone.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">☁️</div><h3>iCloud sync</h3><p>Records sync across your iPhones through your own iCloud. Export a full backup file any time.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">🔒</div><h3>No account</h3><p>No sign-up, no login. Optional anonymous recognition statistics are off unless you turn them on.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">🚗</div><h3>More than one car</h3><p>Keep a separate logbook for each car and switch cars from the top of the Clock-in screen.</p></div>
+        <div class="feature"><div class="ico" aria-hidden="true">🌐</div><h3>English & 简体中文</h3><p>Use the app in English or Simplified Chinese. The PDF and CSV can be exported in English either way.</p></div>
+      </div>
+      <p class="note">OdoSnap records the details set out in section DE 7 of the Income Tax Act 2007 (NZ) and section 28-125 of the Income Tax Assessment Act 1997 (AU): start and end dates, odometer readings at the start and end of the period, and the date, distance and purpose of each business trip. Whether and how much you can claim is a question for your accountant.</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="screenshots">
+    <div class="wrap">
+      <h2>Screenshots</h2>
+      <div class="shots">
+        <figure><div class="phone"><img src="/app-pages/cartracker/img/en-1-capture.jpg" alt="OdoSnap screenshot: Snap the odometer, check the reading" width="552" height="1200" loading="lazy"></div><figcaption>Snap the odometer, check the reading</figcaption></figure>
+        <figure><div class="phone"><img src="/app-pages/cartracker/img/en-2-history.jpg" alt="OdoSnap screenshot: Every trip, grouped by day" width="552" height="1200" loading="lazy"></div><figcaption>Every trip, grouped by day</figcaption></figure>
+        <figure><div class="phone"><img src="/app-pages/cartracker/img/en-3-reports.jpg" alt="OdoSnap screenshot: Business-use percentage for the period" width="552" height="1200" loading="lazy"></div><figcaption>Business-use percentage for the period</figcaption></figure>
+        <figure><div class="phone"><img src="/app-pages/cartracker/img/en-4-pdf.jpg" alt="OdoSnap screenshot: PDF logbook for your accountant" width="552" height="1200" loading="lazy"></div><figcaption>PDF logbook for your accountant</figcaption></figure>
+        <figure><div class="phone"><img src="/app-pages/cartracker/img/en-5-parking.jpg" alt="OdoSnap screenshot: Places fill themselves in" width="552" height="1200" loading="lazy"></div><figcaption>Places fill themselves in</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="privacy">
+    <div class="wrap narrow">
+      <h2>Your logbook stays yours</h2>
+      <div class="highlight">Odometer photos and readings stay on your devices and in your own iCloud. No account, no sign-in.</div>
+      <ul class="checklist">
+        <li>The odometer is read on your iPhone — photos are never uploaded</li>
+        <li>Location is optional and only used while the app is open, to attach the place to a reading</li>
+        <li>Anonymous recognition statistics are optional, off by default, and never include photos, readings or vehicle details</li>
+      </ul>
+      <p>Read the full <a href="/app-pages/cartracker/privacy-policy.html">Privacy Policy</a> and the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>.</p>
+    </div>
+  </section>
+
+  <section class="block alt" id="pricing">
+    <div class="wrap narrow">
+      <h2>OdoSnap Pro</h2>
+      <p class="intro">Reading the odometer is free. Saving records needs OdoSnap Pro.</p>
+      <ul class="checklist">
+        <li>OdoSnap Pro yearly or monthly, auto-renewing subscriptions</li>
+        <li>1-week free trial for new subscribers</li>
+        <li>Family Sharing supported</li>
+        <li>Without a subscription, your existing records can still be viewed, edited and exported</li>
+        <li>Cancel any time in Settings › your name › Subscriptions, at least 24 hours before the end of the current period</li>
+      </ul>
+      <p class="note">In New Zealand: NZ$49.99 a year or NZ$6.99 a month. Prices in other countries are shown in the App Store, which is always the final word.</p>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap narrow">
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details open><summary>Does reading the odometer need an internet connection?</summary><p>No. The photo is read on your iPhone and is never uploaded. On some iPhones OdoSnap offers an optional recognition model download (about 650 MB); that download needs an internet connection once, the reading itself doesn’t.</p></details>
+        <details open><summary>Do I have to check every reading?</summary><p>Yes, and that’s by design. OdoSnap suggests a reading; you look at it before saving. If it’s wrong, tap the number to fix it or type it in. The logbook is your record, so the final number is always yours.</p></details>
+        <details><summary>Where is my data stored?</summary><p>On your iPhone and in your own iCloud (your private iCloud database). There is no account and no server of ours holding your logbook — the developer can’t see it.</p></details>
+        <details><summary>I got a new iPhone. Will my records come across?</summary><p>Sign in to the same iCloud account and turn on iCloud for OdoSnap; records sync from your own iCloud (the first sync can take a few minutes). You can also make a full backup file in Settings › Data › Data management and restore it later.</p></details>
+        <details><summary>Is there an Android version?</summary><p>Not yet. An Android version is expected in 2027. For now OdoSnap runs on iPhone with iOS 17 or later.</p></details>
+        <details><summary>Can I hand the logbook straight to IRD or the ATO?</summary><p>OdoSnap records the details listed in section DE 7 of the Income Tax Act 2007 (NZ) and section 28-125 of the Income Tax Assessment Act 1997 (AU), and exports them as a PDF or CSV. It is not approved or endorsed by Inland Revenue or the ATO, and whether — and how much — you can claim depends on your situation. Give the export to your accountant and ask them.</p></details>
+        <details><summary>Does driving from home to my office count as business?</summary><p>Usually not. Both Inland Revenue and the ATO treat travel between home and your regular workplace as private, with limited exceptions such as carrying bulky tools or itinerant work. Mark those trips as Private. See <a href="/app-pages/cartracker/guides/is-driving-to-work-a-business-trip/">Is driving to work a business trip?</a></p></details>
+        <details><summary>How do I cancel my subscription?</summary><p>In iPhone Settings › your name › Subscriptions, or in OdoSnap Settings › Subscription › Manage Subscription. Cancel at least 24 hours before the end of the current period to avoid the next renewal.</p></details>
+        <details><summary>What happens to my records if my subscription ends?</summary><p>They stay. You can still view, edit and export everything — PDF, CSV and full backups. Only adding new records needs OdoSnap Pro.</p></details>
+        <details><summary>Which languages and iPhones are supported?</summary><p>English and Simplified Chinese, on iPhone with iOS 17 or later. The PDF and CSV can be exported in English whatever language the app is in.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="guides">
+    <div class="wrap narrow">
+      <h2>Guides</h2>
+      <p class="intro">Plain-English help with vehicle logbooks in New Zealand and Australia, with links to the official pages.</p>
+      <ul class="guide-list">
+        <li><a href="/app-pages/cartracker/guides/nz-90-day-vehicle-logbook/"><strong>How to keep a 90-day vehicle logbook in New Zealand</strong><span>What IRD asks you to record, how long the 90 days must run, how long the result lasts and when to redo it.</span></a></li>
+        <li><a href="/app-pages/cartracker/guides/ato-12-week-logbook/"><strong>ATO 12-week logbook: what to record</strong><span>The ATO’s list for each journey and for the period, the 12-week rule and how long a logbook stays valid.</span></a></li>
+        <li><a href="/app-pages/cartracker/guides/business-use-percentage-logbook/"><strong>How to work out your business-use percentage from a logbook</strong><span>Business km ÷ total km × 100, with worked examples and the mistakes that skew the number.</span></a></li>
+        <li><a href="/app-pages/cartracker/guides/is-driving-to-work-a-business-trip/"><strong>Is driving to work a business trip?</strong><span>Why home-to-office travel is usually private in NZ and Australia, and the exceptions.</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block final-cta" id="download">
+    <div class="wrap narrow">
+      <img src="/app-pages/cartracker/icon.png" alt="" width="80" height="80">
+      <h2>Start your logbook with one photo</h2>
+      <p>For iPhone with iOS 17 or later. Reading the odometer is free; saving records needs OdoSnap Pro (1-week free trial). Android version coming in 2027.</p>
+      <a class="appstore-btn" href="https://apps.apple.com/app/id6815576366" aria-label="Download OdoSnap on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
+    </div>
+  </section>
+
+  <section class="block alt" id="support">
+    <div class="wrap narrow">
       <h2>Support</h2>
-      <p>Questions, feedback or a reading the app got wrong? Email <a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a>. Please include your iPhone model and iOS version.</p>
-    </section>
-
-    <section>
-      <h2>Common questions</h2>
-      <ul>
-        <li><strong>The reading is wrong</strong> — tap the number to fix it, or type it in. OdoSnap suggests a reading; you always confirm it before saving.</li>
-        <li><strong>Restore my subscription</strong> — Settings › Subscription › Restore Purchases, signed in with the Apple Account you subscribed with.</li>
-        <li><strong>Cancel or change my plan</strong> — Settings › Subscription › Manage Subscription, or iPhone Settings › your name › Subscriptions.</li>
-        <li><strong>My records on a new iPhone</strong> — sign in to the same iCloud account and turn on iCloud for OdoSnap. Records sync from your own iCloud; the first sync can take a few minutes.</li>
-        <li><strong>Keep a copy</strong> — Settings › Data › Data management lets you export all records as CSV, or make a full backup file you can restore later.</li>
-        <li><strong>Does OdoSnap tell me what I can claim?</strong> — No. It helps you keep the records; check with your accountant about what you can claim.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Privacy</h2>
-      <div class="highlight">
-        <p>Odometer photos and readings stay on your devices and in your own iCloud. No account, no sign-in. Anonymous recognition statistics are optional and off by default.</p>
+      <div class="support-box">
+        <p>Questions, feedback or a reading the app got wrong? Email <a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a> — please include your iPhone model and iOS version.</p>
+        <ul>
+          <li>Reading is wrong: tap the number to fix it, or type it in</li>
+          <li>Restore your subscription: Settings › Subscription › Restore Purchases, signed in with the Apple Account you subscribed with</li>
+          <li>Keep a copy: Settings › Data › Data management exports all records as CSV or a full backup file</li>
+          <li>Answers to common questions: <a href="#faq">FAQ</a></li>
+          <li>How your data is handled: <a href="/app-pages/cartracker/privacy-policy.html">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a></li>
+        </ul>
       </div>
-      <p style="margin-top: 12px;">Read the full <a href="privacy-policy.html">Privacy Policy</a> and the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>.</p>
-    </section>
+    </div>
+  </section>
+</main>
 
-    <section>
-      <p>OdoSnap is not affiliated with or endorsed by Inland Revenue or the Australian Taxation Office. It is not tax advice.</p>
-    </section>
-  </div>
-
-  <!-- 中文 -->
-  <div id="lang-zh" class="hidden">
-    <section>
-      <h2>它能做什么</h2>
-      <p>里程拍拍帮你记新西兰（90 天）和澳洲（12 周）的车辆日志。拍一下里程表，看一眼 App 读出来的数字，没问题就保存。读数会连成行程，「报告」里能看公务使用比例，并导出 PDF 日志或 CSV 表格。</p>
-    </section>
-
-    <section>
-      <h2>支持</h2>
-      <p>有问题、建议，或者遇到读错的情况，请发邮件到 <a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a>，最好写上你的 iPhone 型号和 iOS 版本。</p>
-    </section>
-
-    <section>
-      <h2>常见问题</h2>
-      <ul>
-        <li><strong>读数不对</strong> — 点一下数字就能改，也可以直接手动输入。里程拍拍只是给出建议读数，保存前都由你确认。</li>
-        <li><strong>恢复订阅</strong> — 设置 › 订阅 › 恢复购买。要登录当初订阅用的 Apple 账户。</li>
-        <li><strong>取消或更换方案</strong> — 设置 › 订阅 › 管理订阅，或者在 iPhone 的「设置 › 你的名字 › 订阅」里操作。</li>
-        <li><strong>换新 iPhone 后记录还在吗</strong> — 登录同一个 iCloud 账户，并为里程拍拍打开 iCloud。记录从你自己的 iCloud 同步过来，第一次可能要等几分钟。</li>
-        <li><strong>想留一份备份</strong> — 设置 › 数据 › 数据管理，可以把全部记录导出成 CSV，或者做一份完整备份，以后可以恢复。</li>
-        <li><strong>里程拍拍会告诉我能抵扣什么吗</strong> — 不会。它只帮你把记录记好，能抵扣哪些请咨询你的会计。</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>隐私</h2>
-      <div class="highlight">
-        <p>里程表照片和读数只存在你的设备和你自己的 iCloud 里。不用注册，不用登录。匿名识别统计是可选的，默认关闭。</p>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <nav aria-label="OdoSnap">
+        <h2>OdoSnap</h2>
+        <ul>
+          <li><a href="/app-pages/cartracker/">Home</a></li>
+          <li><a href="https://apps.apple.com/app/id6815576366">Download on the App Store</a></li>
+          <li><a href="/app-pages/cartracker/privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a></li>
+        </ul>
+      </nav>
+      <nav class="footer-guides" aria-label="Guides">
+        <h2>Guides</h2>
+        <ul>
+          <li><a href="/app-pages/cartracker/guides/nz-90-day-vehicle-logbook/">Keep a 90-day vehicle logbook in NZ</a></li>
+          <li><a href="/app-pages/cartracker/guides/ato-12-week-logbook/">ATO 12-week logbook: what to record</a></li>
+          <li><a href="/app-pages/cartracker/guides/business-use-percentage-logbook/">Work out your business-use percentage</a></li>
+          <li><a href="/app-pages/cartracker/guides/is-driving-to-work-a-business-trip/">Is driving to work a business trip?</a></li>
+          <li><a href="/app-pages/cartracker/guides/">All guides</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Support</h2>
+        <ul>
+          <li><a href="mailto:zongzheng_app@icloud.com">zongzheng_app@icloud.com</a></li>
+        </ul>
       </div>
-      <p style="margin-top: 12px;">查看完整的<a href="privacy-policy.html">隐私政策</a>和<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">使用条款（EULA）</a>。</p>
-    </section>
-
-    <section>
-      <p>里程拍拍与新西兰税务局（Inland Revenue）和澳大利亚税务局（ATO）没有任何关联，也未获其认可，不构成税务建议。</p>
-    </section>
+      <div>
+        <h2>Language</h2>
+        <ul>
+          <li><a href="/app-pages/cartracker/" hreflang="en" lang="en">English</a></li>
+          <li><a href="/app-pages/cartracker/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disclaimer">OdoSnap is not affiliated with or endorsed by Inland Revenue (New Zealand) or the Australian Taxation Office. This site is general information, not tax advice — check with your accountant about what you can claim.</p>
+    <p class="copyright">&copy; 2026 Zongzheng Wang</p>
   </div>
-
-  <footer>
-    <p><a href="privacy-policy.html">Privacy Policy · 隐私政策</a></p>
-    <p style="margin-top: 4px;">&copy; 2026 Zongzheng Wang</p>
-  </footer>
-</div>
-
-<script>
-function switchLang(lang) {
-  const en = lang === 'en';
-  document.getElementById('lang-en').classList.toggle('hidden', !en);
-  document.getElementById('lang-zh').classList.toggle('hidden', en);
-  document.getElementById('subtitle-en').classList.toggle('hidden', !en);
-  document.getElementById('subtitle-zh').classList.toggle('hidden', en);
-  document.getElementById('btn-en').classList.toggle('active', en);
-  document.getElementById('btn-zh').classList.toggle('active', !en);
-  document.documentElement.lang = en ? 'en' : 'zh-Hans';
-}
-if ((navigator.language || '').toLowerCase().startsWith('zh')) switchLang('zh');
-</script>
+</footer>
 
 </body>
 </html>
