@@ -288,3 +288,19 @@ body:lang(zh-Hant) { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Tex
   .langbar .wrap { justify-content: center; }
   .langbar span.label { display: none; }
 }
+
+/* ---------- Narrow-screen fixes (2026-12-05) ---------- */
+/* Let the brand shrink instead of pushing the nav off-screen. */
+.topbar .wrap > * { min-width: 0; }
+.topnav { flex: none; }
+.brand { display: block; overflow: hidden; text-overflow: ellipsis; }
+.brand img { display: inline-block; vertical-align: middle; margin: -3px 10px 0 0; }
+/* Grid children may shrink below their longest unbreakable line. */
+.hero .wrap > * { min-width: 0; }
+.meta { display: flex; flex-wrap: wrap; row-gap: 4px; }
+.meta span + span::before { content: none; }           /* no dot at the start of a wrapped line */
+.meta span:not(:last-child)::after { content: "·"; margin: 0 8px; }
+@media (max-width: 420px) {
+  .brand { font-size: 0; }               /* icon only on small phones; name stays in the accessibility tree */
+  .brand img { margin-right: 0; }
+}
