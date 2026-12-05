@@ -302,8 +302,9 @@ body:lang(zh-Hant) { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Tex
 /* Let the brand shrink instead of pushing the nav off-screen. */
 .topbar .wrap > * { min-width: 0; }
 .topnav { flex: none; }
-.brand { display: block; overflow: hidden; text-overflow: ellipsis; height: 32px; line-height: 32px; }
-.brand img { display: inline-block; vertical-align: top; margin: 0 10px 0 0; }
+/* Keep the original flex layout so the icon is never inside a clipped line box (Safari clipped it). Only the name is cut off on the right. */
+.brand { min-width: 0; overflow: hidden; }
+.brand img { flex: none; }
 /* Grid children may shrink below their longest unbreakable line. */
 .hero .wrap > * { min-width: 0; }
 .meta { display: flex; flex-wrap: wrap; row-gap: 4px; }
@@ -311,5 +312,5 @@ body:lang(zh-Hant) { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Tex
 .meta span:not(:last-child)::after { content: "·"; margin: 0 8px; }
 @media (max-width: 420px) {
   .brand { font-size: 0; }               /* icon only on small phones; name stays in the accessibility tree */
-  .brand img { margin-right: 0; }
+  .brand { gap: 0; }
 }
