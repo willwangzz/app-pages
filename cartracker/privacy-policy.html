@@ -83,8 +83,11 @@
     margin-top: 32px;
   }
 </style>
+<link rel="stylesheet" href="/app-pages/assets/global.css">
 </head>
-<body>
+<body class="legacy">
+<nav class="sitebar" aria-label="Site"><div class="sb-in"><a href="/">All Apps</a><span class="sb-sep" aria-hidden="true">›</span><a href="/app-pages/cartracker/">OdoSnap</a></div></nav>
+
 <div class="container">
   <header>
     <h1>Privacy Policy</h1>
@@ -117,6 +120,11 @@
     <section>
       <h2>Camera and photos</h2>
       <p>The camera and photo library are used only to capture odometer photos. Reading the number from the photo (text recognition) happens on your device.</p>
+    </section>
+
+    <section>
+      <h2>Optional recognition model download</h2>
+      <p>In Settings › Photo recognition you can choose to download the Qwen recognition model (about 650 MB). It is downloaded only when you tap Download, directly from Hugging Face (huggingface.co, Hugging Face, Inc.), which hosts the model files. Like any download, Hugging Face receives your IP address and standard request information; see the <a href="https://huggingface.co/privacy">Hugging Face privacy policy</a>. No photos, readings, vehicle details or other app data are sent. The model is stored only on that iPhone, is not backed up, and runs entirely on your device. You can delete it at any time in the same place.</p>
     </section>
 
     <section>
@@ -190,6 +198,11 @@
     </section>
 
     <section>
+      <h2>可选的识别模型下载</h2>
+      <p>你可以在「设置 › 拍照识别」里选择下载识别模型 Qwen（约 650 MB）。只有在你点「下载」时才会下载，文件直接来自托管模型的 Hugging Face（huggingface.co，Hugging Face, Inc.）。和任何下载一样，Hugging Face 会收到你的 IP 地址和常规的请求信息，详见 <a href="https://huggingface.co/privacy">Hugging Face 隐私政策</a>。不会发送任何照片、读数、车辆信息或其他 App 数据。模型只存在这台 iPhone 上，不会备份，完全在你的设备上运行，随时可以在同一处删除。</p>
+    </section>
+
+    <section>
       <h2>位置</h2>
       <p>只在 App 打开时使用位置，用于记录读数的地点和匹配已保存的停车场。显示地名时，坐标会发送给 Apple 的地理编码服务。地图由 Apple 地图显示。App 不会在后台追踪你的位置。</p>
     </section>
@@ -236,7 +249,7 @@
     </section>
   </div>
 
-  <p class="last-updated">Last updated: November 17, 2026</p>
+  <p class="last-updated">Last updated: December 5, 2026</p>
 </div>
 
 <script>
