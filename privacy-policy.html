@@ -124,9 +124,9 @@
   <div id="lang-en">
     <section>
       <h2>Overview</h2>
-      <p>PhonetiKit 正音 is designed with your privacy as a core principle. The app helps you manage phonetic names for your contacts — and it does so entirely on your device.</p>
+      <p>PhonetiKit 正音 is designed with your privacy as a core principle. The app helps you manage phonetic names for your contacts — and your contacts are processed entirely on your device.</p>
       <div class="highlight">
-        <p>PhonetiKit does not collect, transmit, or share any personal data. Everything stays on your device.</p>
+        <p>PhonetiKit does not collect, transmit, or share any personal data. The developer has no servers and never receives your data.</p>
       </div>
     </section>
 
@@ -148,13 +148,14 @@
         <li>No usage analytics or telemetry</li>
         <li>No tracking or advertising identifiers</li>
         <li>No third-party SDKs or services</li>
-        <li>No network requests are made by the app</li>
+        <li>The app makes no network requests of its own and has no servers; the only data that leaves your device is the optional iCloud sync described below, which goes to your own iCloud account</li>
       </ul>
     </section>
 
     <section>
       <h2>Data Storage</h2>
       <p>All data processed by PhonetiKit resides in your device's local Contacts database, managed by the operating system. PhonetiKit does not maintain a separate database or store copies of your contacts.</p>
+      <p>Starting with version 1.4.0, the readings you confirm in Polyphonic Audit are saved as short hashed records (derived from the name and pinyin, not the contacts themselves) in your own iCloud key-value storage, so they sync between your iPhone, iPad and Mac. Apple stores this data in your iCloud account; the developer cannot access it. If iCloud is turned off for PhonetiKit, these records are kept only on your device.</p>
     </section>
 
     <section>
@@ -178,9 +179,9 @@
   <div id="lang-zh" class="hidden">
     <section>
       <h2>概述</h2>
-      <p>PhonetiKit 正音以保护您的隐私为核心原则。本应用帮助您管理联系人的注音信息，所有操作均在您的设备上完成。</p>
+      <p>PhonetiKit 正音以保护您的隐私为核心原则。本应用帮助您管理联系人的注音信息，联系人数据全部在您的设备上处理。</p>
       <div class="highlight">
-        <p>PhonetiKit 不收集、不传输、不共享任何个人数据。一切信息均保留在您的设备上。</p>
+        <p>PhonetiKit 不收集、不传输、不共享任何个人数据。开发者没有服务器，也不会收到您的任何数据。</p>
       </div>
     </section>
 
@@ -202,13 +203,14 @@
         <li>无使用分析或遥测</li>
         <li>无跟踪或广告标识符</li>
         <li>无第三方 SDK 或服务</li>
-        <li>应用不发起任何网络请求</li>
+        <li>应用本身不发起网络请求，也没有服务器；唯一离开设备的是下文所述、保存在您自己 iCloud 账户里的同步记录</li>
       </ul>
     </section>
 
     <section>
       <h2>数据存储</h2>
       <p>PhonetiKit 处理的所有数据均存储在您设备本地的通讯录数据库中，由操作系统管理。PhonetiKit 不维护单独的数据库，也不存储联系人的副本。</p>
+      <p>从 1.4.0 版起，您在「多音字排查」中确认过的读音会以简短的哈希记录（由姓名和拼音计算得出，不含联系人本身）保存在您自己的 iCloud 键值存储中，用于在您的 iPhone、iPad 和 Mac 之间同步。这些数据由 Apple 保存在您的 iCloud 账户里，开发者无法读取。如果为正音关闭了 iCloud，这些记录只保存在本机。</p>
     </section>
 
     <section>
@@ -229,7 +231,7 @@
   </div>
 
   <footer>
-    <p>Last updated: March 2026 · 最后更新：2026 年 3 月</p>
+    <p>Last updated: December 2026 · 最后更新：2026 年 12 月</p>
     <p style="margin-top:8px"><a href="index.html">← Back to Home</a></p>
   </footer>
 </div>
