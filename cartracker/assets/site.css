@@ -1,7 +1,7 @@
-/* OdoSnap (里程拍拍) site. All shared styles are in /app-pages/assets/app.css. OdoSnap-only rules below. */
+/* Odoshot (里程拍拍) site. All shared styles are in /app-pages/assets/app.css. Odoshot-only rules below. */
 @import url("/app-pages/assets/app.css?v=20261205c");
 
-/* ---------- OdoSnap additions ---------- */
+/* ---------- Odoshot additions ---------- */
 .disclaimer { margin-top: 24px; max-width: 60em; }
 .block .intro + .checklist { margin-top: 0; }
 .article p.callout { font-size: 1.05rem; }
