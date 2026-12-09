@@ -12,11 +12,11 @@
 <meta name="apple-itunes-app" content="app-id=6761170515">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<link rel="icon" type="image/png" href="/app-pages/phonetikit/icon.png">
-<link rel="apple-touch-icon" href="/app-pages/phonetikit/icon.png">
+<link rel="icon" type="image/png" href="/app-pages/phonetikit/icon.png?v=140">
+<link rel="apple-touch-icon" href="/app-pages/phonetikit/icon.png?v=140">
 <meta name="author" content="Zongzheng Wang">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="PhonetiKit – 正音">
+<meta property="og:site_name" content="PhonetiKit - Pinyin Contacts">
 <meta property="og:title" content="Why are Chinese contacts under “#” on iPhone? How to fix it">
 <meta property="og:description" content="On an iPhone set to English, Chinese contacts pile up under “#”. Here’s why, how to add a Phonetic First Name and Phonetic Last Name by hand, and how to fix a whole address book at once.">
 <meta property="og:url" content="https://willwangzz.github.io/app-pages/phonetikit/guides/chinese-contacts-under-hash-iphone/">
@@ -41,7 +41,7 @@
     "description": "On an iPhone set to English, Chinese contacts pile up under “#”. Here’s why, how to add a Phonetic First Name and Phonetic Last Name by hand, and how to fix a whole address book at once.",
     "inLanguage": "en",
     "datePublished": "2026-12-05",
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-09",
     "author": {
       "@type": "Person",
       "name": "Zongzheng Wang"
@@ -54,7 +54,7 @@
     "mainEntityOfPage": "https://willwangzz.github.io/app-pages/phonetikit/guides/chinese-contacts-under-hash-iphone/",
     "about": {
       "@type": "SoftwareApplication",
-      "name": "PhonetiKit - 正音",
+      "name": "PhonetiKit - Pinyin Contacts",
       "operatingSystem": "iOS 16.0 or later, macOS 13.0 or later",
       "applicationCategory": "UtilitiesApplication",
       "downloadUrl": "https://apps.apple.com/app/id6761170515"
@@ -164,7 +164,7 @@
         "name": "Is it safe to let an app edit my contacts?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Check what the app accesses and whether it sends data anywhere. PhonetiKit only reads names and existing phonetic fields, and writes the phonetic name fields. It makes no network requests and collects no data."
+          "text": "Check what the app accesses and whether it sends data anywhere. PhonetiKit only reads names and existing phonetic fields, and writes the phonetic name fields. Your contacts are processed only on the device; there’s no server and no data collection."
         }
       }
     ]
@@ -179,7 +179,7 @@
 
 <header class="topbar">
   <div class="wrap">
-    <a class="brand" href="/app-pages/phonetikit/"><img src="/app-pages/phonetikit/icon.png" alt="" width="32" height="32">PhonetiKit – 正音</a>
+    <a class="brand" href="/app-pages/phonetikit/"><img src="/app-pages/phonetikit/icon.png?v=140" alt="" width="32" height="32">PhonetiKit – 正音</a>
     <nav class="topnav" aria-label="Main">
       <a class="hide-sm" href="/app-pages/phonetikit/guides/">Guides</a>
       <a class="lang-link" href="https://willwangzz.github.io/app-pages/phonetikit/zh/guides/chinese-contacts-under-hash-iphone/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
@@ -231,16 +231,16 @@
       <h3>Option A: a shortcut</h3>
       <p>If you’re comfortable with the Shortcuts app, you may find or build a shortcut for this. How well it works depends on how it turns characters into pinyin and whether it can write the phonetic fields. A shortcut like this gets access to every contact, so read through it before running it, try it on a few contacts first, and check how it handles polyphonic surnames and names that mix Chinese and English.</p>
       <h3>Option B: PhonetiKit</h3>
-      <p>PhonetiKit was made for exactly this job. It scans your contacts, lists every Chinese name that’s missing pinyin and shows you a preview. One tap then fills in Phonetic First Name and Phonetic Last Name for all of them.</p>
+      <p>PhonetiKit was made for exactly this job. Its Add Pinyin tab lists every Chinese name that’s missing pinyin. Tap <strong>Apply Pinyin</strong>, check the list on the <strong>Confirm Changes</strong> screen, and it fills in Phonetic First Name and Phonetic Last Name for all of them.</p>
       <div class="shot-pair">
         <figure><div class="phone"><img src="/app-pages/phonetikit/img/before-contacts.jpg" alt="iPhone Contacts in English with Chinese names grouped under #" width="552" height="1200" loading="lazy"></div><figcaption>Before: everyone under “#”</figcaption></figure>
         <figure><div class="phone"><img src="/app-pages/phonetikit/img/after-contacts.jpg" alt="iPhone Contacts with Chinese names sorted A–Z after adding pinyin" width="552" height="1200" loading="lazy"></div><figcaption>After: sorted A–Z by pinyin</figcaption></figure>
       </div>
       <ul>
-        <li>Common polyphonic surnames such as 单, 曾, 翟 and 区 get their surname reading automatically. Other characters with more than one reading are flagged so you can confirm them.</li>
+        <li>Common polyphonic surnames such as 单, 曾, 翟 and 区 get their surname reading automatically. Other characters with more than one reading are marked <em>To Confirm</em> so you can choose the reading.</li>
         <li>Works with iCloud, Gmail, Exchange and other accounts, and clearly marks accounts that can’t store pinyin.</li>
         <li>The “Add Pinyin to Contacts” Shortcuts action can run on a schedule, so new contacts get pinyin too.</li>
-        <li>Everything happens on your device; the app makes no network requests.</li>
+        <li>Your contacts are processed only on your device. There’s no server; the only thing synced is a hashed record of each reading you confirm, kept in your own iCloud.</li>
         <li>One-time purchase for iPhone, iPad and Mac, no subscription. Requires iOS 16 or later.</li>
       </ul>
 
@@ -265,13 +265,13 @@
         <details><summary>Why is a contact still under “#” after I added pinyin?</summary><p>Usually the field your list sorts by is still empty. Check the sort order under Settings → Contacts → Sort Order (on iOS 18 and later: Settings → Apps → Contacts). With “Last, First” the phonetic last name decides the letter; with “First, Last” it’s the phonetic first name. Filling in both avoids the problem. Some accounts can’t store phonetic names at all, and names that start with a digit or symbol stay under “#”.</p></details>
         <details><summary>Do I have to do this on every device?</summary><p>Not if your contacts sync through iCloud. The phonetic fields are part of the contact card, so they sync to your iPad and Mac.</p></details>
         <details><summary>Should I back up my contacts first?</summary><p>It’s a sensible precaution before any bulk change. On a Mac you can select all contacts in the Contacts app and use File → Export to save a copy.</p></details>
-        <details><summary>Is it safe to let an app edit my contacts?</summary><p>Check what the app accesses and whether it sends data anywhere. PhonetiKit only reads names and existing phonetic fields, and writes the phonetic name fields. It makes no network requests and collects no data.</p></details>
+        <details><summary>Is it safe to let an app edit my contacts?</summary><p>Check what the app accesses and whether it sends data anywhere. PhonetiKit only reads names and existing phonetic fields, and writes the phonetic name fields. Your contacts are processed only on the device; there’s no server and no data collection.</p></details>
       </div>
 
       <aside class="cta-box" aria-label="PhonetiKit">
-        <img src="/app-pages/phonetikit/icon.png" alt="" width="64" height="64">
+        <img src="/app-pages/phonetikit/icon.png?v=140" alt="" width="64" height="64">
         <h2>Fix every Chinese contact in one go</h2>
-        <p>PhonetiKit adds pinyin to all your Chinese contacts in one tap and handles polyphonic surnames. One-time purchase for iPhone, iPad and Mac, no subscription. Requires iOS 16+ or macOS 13+. Everything stays on your device.</p>
+        <p>PhonetiKit adds pinyin to all your Chinese contacts in one tap and handles polyphonic surnames. One-time purchase for iPhone, iPad and Mac, no subscription. Requires iOS 16+ or macOS 13+. Your contacts are processed only on your device.</p>
         <a class="appstore-btn" href="https://apps.apple.com/app/id6761170515" aria-label="Download PhonetiKit on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span><small>Download on the</small><strong>App Store</strong></span></a>
       </aside>
 
