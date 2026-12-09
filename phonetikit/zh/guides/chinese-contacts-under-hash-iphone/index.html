@@ -12,11 +12,11 @@
 <meta name="apple-itunes-app" content="app-id=6761170515">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<link rel="icon" type="image/png" href="/app-pages/phonetikit/icon.png">
-<link rel="apple-touch-icon" href="/app-pages/phonetikit/icon.png">
+<link rel="icon" type="image/png" href="/app-pages/phonetikit/icon.png?v=140">
+<link rel="apple-touch-icon" href="/app-pages/phonetikit/icon.png?v=140">
 <meta name="author" content="Zongzheng Wang">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="PhonetiKit – 正音">
+<meta property="og:site_name" content="正音 - 通讯录拼音排序">
 <meta property="og:title" content="iPhone 英文系统中文联系人全在 # 下？三种解决方法">
 <meta property="og:description" content="iPhone 系统语言设为英文后，中文联系人全挤在「#」下面。本文讲清原因，并给出改系统语言、手动添加姓氏/名字拼音、批量写入拼音三种方法和对比。">
 <meta property="og:url" content="https://willwangzz.github.io/app-pages/phonetikit/zh/guides/chinese-contacts-under-hash-iphone/">
@@ -41,7 +41,7 @@
     "description": "iPhone 系统语言设为英文后，中文联系人全挤在「#」下面。本文讲清原因，并给出改系统语言、手动添加姓氏/名字拼音、批量写入拼音三种方法和对比。",
     "inLanguage": "zh-Hans",
     "datePublished": "2026-12-05",
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-09",
     "author": {
       "@type": "Person",
       "name": "Zongzheng Wang"
@@ -54,7 +54,7 @@
     "mainEntityOfPage": "https://willwangzz.github.io/app-pages/phonetikit/zh/guides/chinese-contacts-under-hash-iphone/",
     "about": {
       "@type": "SoftwareApplication",
-      "name": "PhonetiKit - 正音",
+      "name": "正音 - 通讯录拼音排序",
       "operatingSystem": "iOS 16.0 or later, macOS 13.0 or later",
       "applicationCategory": "UtilitiesApplication",
       "downloadUrl": "https://apps.apple.com/app/id6761170515"
@@ -164,7 +164,7 @@
         "name": "让 App 修改通讯录安全吗？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "要看它访问哪些数据、会不会把数据传出去。正音只读取姓名和已有的拼音字段，只写入拼音字段，不发起任何网络请求，不收集任何数据。"
+          "text": "要看它访问哪些数据、会不会把数据传出去。正音只读取姓名和已有的拼音字段，只写入拼音字段；联系人只在本机处理，没有服务器，不收集任何数据。"
         }
       }
     ]
@@ -179,7 +179,7 @@
 
 <header class="topbar">
   <div class="wrap">
-    <a class="brand" href="/app-pages/phonetikit/zh/"><img src="/app-pages/phonetikit/icon.png" alt="" width="32" height="32">PhonetiKit – 正音</a>
+    <a class="brand" href="/app-pages/phonetikit/zh/"><img src="/app-pages/phonetikit/icon.png?v=140" alt="" width="32" height="32">PhonetiKit – 正音</a>
     <nav class="topnav" aria-label="Main">
       <a class="hide-sm" href="/app-pages/phonetikit/zh/guides/">教程</a>
       <a class="lang-link" href="https://willwangzz.github.io/app-pages/phonetikit/guides/chinese-contacts-under-hash-iphone/" hreflang="en" lang="en">English</a>
@@ -231,16 +231,16 @@
       <h3>选项 A：快捷指令</h3>
       <p>如果你熟悉「快捷指令」（Shortcuts）App，可以找或者自己做一个快捷指令来批量处理。效果取决于它怎么把汉字转成拼音，以及能不能写入拼音字段。这类快捷指令能访问你的全部联系人，运行前最好先看一遍它的内容，先拿几个联系人试，并留意多音字姓氏和中英混合姓名的处理结果。</p>
       <h3>选项 B：正音（PhonetiKit）</h3>
-      <p>正音就是为这件事做的。它会扫描通讯录，列出所有缺少拼音的中文联系人，先让你预览结果，确认后一键为全部联系人填好名字拼音和姓氏拼音。</p>
+      <p>正音就是为这件事做的。它的「添加拼音」标签页会列出所有缺少拼音的中文联系人；点<strong>应用拼音</strong>，在<strong>确认更改</strong>页面看一遍，就会为全部联系人填好名字拼音和姓氏拼音。</p>
       <div class="shot-pair">
         <figure><div class="phone"><img src="/app-pages/phonetikit/img/before-contacts.jpg" alt="英文系统的 iPhone 通讯录，中文名字全部在 # 分组下" width="552" height="1200" loading="lazy"></div><figcaption>之前：全挤在「#」下</figcaption></figure>
         <figure><div class="phone"><img src="/app-pages/phonetikit/img/after-contacts.jpg" alt="写入拼音后，中文联系人按 A–Z 排序" width="552" height="1200" loading="lazy"></div><figcaption>之后：按拼音 A–Z 排好</figcaption></figure>
       </div>
       <ul>
-        <li>单、曾、翟、区等常见多音字姓氏自动按姓氏读音处理；名字里其他多音字会标出来，由你确认读音。</li>
+        <li>单、曾、翟、区等常见多音字姓氏自动按姓氏读音处理；名字里其他多音字会标为「待确认」，由你选择读音。</li>
         <li>支持 iCloud、Gmail、Exchange 等多个账户，不能保存拼音的账户会明确标出。</li>
         <li>快捷指令动作「为联系人添加拼音」可以设成自动化定期运行，新加的联系人也能自动补上拼音。</li>
-        <li>所有处理都在本机完成，不发起任何网络请求。</li>
+        <li>联系人只在本机处理；没有服务器，唯一同步的是你确认过的读音的哈希记录，存在你自己的 iCloud 里。</li>
         <li>一次购买，iPhone、iPad、Mac 通用，无订阅。需要 iOS 16 或更高版本。</li>
       </ul>
 
@@ -265,13 +265,13 @@
         <details><summary>已经加了拼音，为什么联系人还在「#」下面？</summary><p>通常是列表用来排序的那个字段还空着。可以在 Settings → Contacts（iOS 18 起是 Settings → Apps → Contacts，中文系统里是「设置」→「App」→「通讯录」）里看 Sort Order 排序设置：按 “Last, First” 排序时由姓氏拼音决定分组，按 “First, Last” 排序时由名字拼音决定。两个都填就不会有这个问题。另外，有些账户不能保存拼音字段；以数字或符号开头的名字也会一直在「#」下。</p></details>
         <details><summary>每台设备都要重新弄一遍吗？</summary><p>如果联系人通过 iCloud 同步就不用。拼音字段是名片的一部分，会同步到 iPad 和 Mac。</p></details>
         <details><summary>批量修改前要不要先备份？</summary><p>做任何批量改动前备份一下都是好习惯。在 Mac 的通讯录 App 里全选联系人，用 File → Export（文件 → 导出）就能存一份副本。</p></details>
-        <details><summary>让 App 修改通讯录安全吗？</summary><p>要看它访问哪些数据、会不会把数据传出去。正音只读取姓名和已有的拼音字段，只写入拼音字段，不发起任何网络请求，不收集任何数据。</p></details>
+        <details><summary>让 App 修改通讯录安全吗？</summary><p>要看它访问哪些数据、会不会把数据传出去。正音只读取姓名和已有的拼音字段，只写入拼音字段；联系人只在本机处理，没有服务器，不收集任何数据。</p></details>
       </div>
 
       <aside class="cta-box" aria-label="PhonetiKit">
-        <img src="/app-pages/phonetikit/icon.png" alt="" width="64" height="64">
+        <img src="/app-pages/phonetikit/icon.png?v=140" alt="" width="64" height="64">
         <h2>一次给所有中文联系人补上拼音</h2>
-        <p>正音一键为全部中文联系人写入拼音，自动处理多音字姓氏。一次购买，iPhone、iPad、Mac 通用，无订阅。支持 iOS 16+ / macOS 13+，数据只在本机处理。</p>
+        <p>正音一键为全部中文联系人写入拼音，自动处理多音字姓氏。一次购买，iPhone、iPad、Mac 通用，无订阅。支持 iOS 16+ / macOS 13+，联系人只在本机处理。</p>
         <a class="appstore-btn" href="https://apps.apple.com/app/id6761170515" aria-label="在 App Store 下载正音"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span><small>在 App Store 下载</small><strong>App Store</strong></span></a>
       </aside>
 

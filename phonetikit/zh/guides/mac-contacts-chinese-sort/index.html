@@ -12,11 +12,11 @@
 <meta name="apple-itunes-app" content="app-id=6761170515">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<link rel="icon" type="image/png" href="/app-pages/phonetikit/icon.png">
-<link rel="apple-touch-icon" href="/app-pages/phonetikit/icon.png">
+<link rel="icon" type="image/png" href="/app-pages/phonetikit/icon.png?v=140">
+<link rel="apple-touch-icon" href="/app-pages/phonetikit/icon.png?v=140">
 <meta name="author" content="Zongzheng Wang">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="PhonetiKit – 正音">
+<meta property="og:site_name" content="正音 - 通讯录拼音排序">
 <meta property="og:title" content="Mac 通讯录中文名字排序乱了怎么办">
 <meta property="og:description" content="Mac 英文系统下，通讯录里的中文名字不按 A–Z 排？检查「排序方式」设置、手动添加拼音字段，或者让 iCloud 把 iPhone 上的拼音同步过来。macOS 分步教程。">
 <meta property="og:url" content="https://willwangzz.github.io/app-pages/phonetikit/zh/guides/mac-contacts-chinese-sort/">
@@ -41,7 +41,7 @@
     "description": "Mac 英文系统下，通讯录里的中文名字不按 A–Z 排？检查「排序方式」设置、手动添加拼音字段，或者让 iCloud 把 iPhone 上的拼音同步过来。macOS 分步教程。",
     "inLanguage": "zh-Hans",
     "datePublished": "2026-12-05",
-    "dateModified": "2026-12-05",
+    "dateModified": "2026-12-09",
     "author": {
       "@type": "Person",
       "name": "Zongzheng Wang"
@@ -54,7 +54,7 @@
     "mainEntityOfPage": "https://willwangzz.github.io/app-pages/phonetikit/zh/guides/mac-contacts-chinese-sort/",
     "about": {
       "@type": "SoftwareApplication",
-      "name": "PhonetiKit - 正音",
+      "name": "正音 - 通讯录拼音排序",
       "operatingSystem": "iOS 16.0 or later, macOS 13.0 or later",
       "applicationCategory": "UtilitiesApplication",
       "downloadUrl": "https://apps.apple.com/app/id6761170515"
@@ -161,7 +161,7 @@
 
 <header class="topbar">
   <div class="wrap">
-    <a class="brand" href="/app-pages/phonetikit/zh/"><img src="/app-pages/phonetikit/icon.png" alt="" width="32" height="32">PhonetiKit – 正音</a>
+    <a class="brand" href="/app-pages/phonetikit/zh/"><img src="/app-pages/phonetikit/icon.png?v=140" alt="" width="32" height="32">PhonetiKit – 正音</a>
     <nav class="topnav" aria-label="Main">
       <a class="hide-sm" href="/app-pages/phonetikit/zh/guides/">教程</a>
       <a class="lang-link" href="https://willwangzz.github.io/app-pages/phonetikit/guides/mac-contacts-chinese-sort/" hreflang="en" lang="en">English</a>
@@ -205,13 +205,14 @@
       <p>逐张编辑适合少量联系人。整个通讯录的话，用正音有两种简单做法：</p>
       <ul>
         <li><strong>在 iPhone 或 iPad 上处理</strong>，让 iCloud 把拼音同步到 Mac。</li>
-        <li><strong>在 Mac 上用正音。</strong>Mac 版包含在同一次购买里，用法一样：扫描、确认标出的多音字、写入。需要 macOS 13 或更高版本。</li>
+        <li><strong>在 Mac 上用正音。</strong>Mac 版包含在同一次购买里，侧边栏里同样是「添加拼音」「审查拼音」「多音字排查」三项。在<strong>添加拼音</strong>里为标着「待确认」的名字选择读音，再点<strong>应用拼音</strong>。支持键盘操作（方向键选择、空格勾选、回车编辑），常用操作也都在菜单栏里。需要 macOS 13 或更高版本。</li>
+        <li><strong>读音只需确认一次。</strong>在<strong>多音字排查</strong>里确认过的读音会通过 iCloud 在 iPhone、iPad 和 Mac 之间同步，不用在其他设备上再确认一遍。</li>
       </ul>
       <figure class="mac">
-        <img src="/app-pages/phonetikit/img/mac-zh.jpg" alt="Mac 版正音：中文联系人和推荐拼音" width="1440" height="900" loading="lazy">
-        <figcaption>Mac 版正音</figcaption>
+        <img src="/app-pages/phonetikit/img/mac-zh.webp" alt="Mac 版正音：「添加拼音」列表和推荐拼音，侧边栏有添加拼音、审查拼音、多音字排查" width="1440" height="900" loading="lazy">
+        <figcaption>Mac 版正音：侧边栏里的「添加拼音」</figcaption>
       </figure>
-      <p>不管哪种做法，正音都只写入拼音字段，自动处理常见多音字姓氏，所有处理都在本机完成，不发起任何网络请求。</p>
+      <p>不管哪种做法，正音都只写入拼音字段，自动处理常见多音字姓氏，联系人只在本机处理。</p>
 
       <h2>常见问题排查</h2>
       <ul>
@@ -230,9 +231,9 @@
       </div>
 
       <aside class="cta-box" aria-label="PhonetiKit">
-        <img src="/app-pages/phonetikit/icon.png" alt="" width="64" height="64">
+        <img src="/app-pages/phonetikit/icon.png?v=140" alt="" width="64" height="64">
         <h2>一次给所有中文联系人补上拼音</h2>
-        <p>正音一键为全部中文联系人写入拼音，自动处理多音字姓氏。一次购买，iPhone、iPad、Mac 通用，无订阅。支持 iOS 16+ / macOS 13+，数据只在本机处理。</p>
+        <p>正音一键为全部中文联系人写入拼音，自动处理多音字姓氏。一次购买，iPhone、iPad、Mac 通用，无订阅。支持 iOS 16+ / macOS 13+，联系人只在本机处理。</p>
         <a class="appstore-btn" href="https://apps.apple.com/app/id6761170515" aria-label="在 App Store 下载正音"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><span><small>在 App Store 下载</small><strong>App Store</strong></span></a>
       </aside>
 
